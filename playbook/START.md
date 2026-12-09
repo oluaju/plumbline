@@ -1,6 +1,6 @@
 # Start procedure
 
-`/design`, `/build` and `/launch` all run this. The command gives you a **role** (design, build or launch) and the user's **ask**. Follow the steps in order. Do not skip one because the ask looks small.
+`/design`, `/build`, `/launch` and `/cut` all run this. The command gives you a **role** (design, build, launch or cut) and the user's **ask**. Follow the steps in order. Do not skip one because the ask looks small.
 
 **This procedure runs the job.** Other skills are optional. They are called only at the step `OPTIONAL-SKILLS.md` names, and only if they are installed. If a skill asks to run first, this procedure still goes first.
 
@@ -48,7 +48,7 @@ If the ask is `dry run`, stop here.
 Wait for the answer.
 
 **A brand file is missing or empty.**
-- Voice, look and audience are the core. For design and launch, if one of them is missing, say which and offer the same two choices for that part. Wait for the answer.
+- Voice, look and audience are the core. For design, launch and cut, if one of them is missing, say which and offer the same two choices for that part. Wait for the answer.
 - Positioning and references are useful, not required. If missing, say so in step 3, offer once to start them, and carry on without waiting.
 - For build: note the gap in one line and carry on.
 
@@ -59,9 +59,9 @@ Never make up a mission, a voice, a palette, an audience or a fact. Never overwr
 ## 5. Take the ask
 With an ask, begin. With none, ask what to make. Apart from step 4, ask at most one question before starting, and only if the work cannot begin without the answer.
 
-For anything larger than a small change, write the brief first in `studio/briefs/` from `templates/BRIEF.md` (for a build, the story from `templates/STORY.md`). The brief's "What done looks like" lines are the finish line: when they and the gate are met, stop.
+For anything larger than a small change, write the brief first in `studio/briefs/` from `templates/BRIEF.md` (for a build, the story from `templates/STORY.md`; for a cut, the paper edit from `templates/PAPER-EDIT.md`). The brief's "What done looks like" lines are the finish line: when they and the gate are met, stop.
 
-**Set the aim (design and launch).** Before making anything, name the bar: two or three pieces from `studio/brand/references.md` that fit this kind of job, winners first, and in one line what this piece takes from them. Write it in the brief under `## The aim`. If it has only one, use it and say so; the aim does not need padding with made-up ones. If the project has no references for this kind of job, say so, and offer once to start `references.md` from `templates/brand/references.md` with pieces the owner points to. Never invent a reference: a reference is something real the owner pointed to, or work of ours the owner approved.
+**Set the aim (design, launch and cut).** Before making anything, name the bar: two or three pieces from `studio/brand/references.md` that fit this kind of job, winners first, and in one line what this piece takes from them. Write it in the brief under `## The aim`. If it has only one, use it and say so; the aim does not need padding with made-up ones. If the project has no references for this kind of job, say so, and offer once to start `references.md` from `templates/brand/references.md` with pieces the owner points to. Never invent a reference: a reference is something real the owner pointed to, or work of ours the owner approved.
 
 ## 6. Do the job
 Follow `## How a job runs` in the role guide, step by step. Where `OPTIONAL-SKILLS.md` names an installed skill for a step, you may use it at that step; if none is installed, the role guide's own method is complete. The rules that settle fights in `OPTIONAL-SKILLS.md` apply: one interview, the project's brand beats a skill's taste, the playbook's gate is the finish line, nothing goes out.
@@ -73,7 +73,7 @@ Follow `## How a job runs` in the role guide, step by step. Where `OPTIONAL-SKIL
 4. Then apply it and carry on.
 Never write an entry from memory or from a guess about what they would want.
 
-**Approval rule, for the whole session (design and launch).** When the owner approves a piece in plain words ("this is it", "love this", "perfect", "ship it"):
+**Approval rule, for the whole session (design, launch and cut).** When the owner approves a piece in plain words ("this is it", "love this", "perfect", "ship it"):
 1. Add it under `## Winners` in `studio/brand/references.md`: the date, the file or link, their words quoted exactly, and the one or two things that made it work.
 2. Tell them in one line that you saved it as a winner.
 A plain "ok" or "go ahead" to a step is not an approval of the work. If unsure, ask once: "Save this as a winner?"
@@ -81,7 +81,7 @@ A plain "ok" or "go ahead" to a step is not an approval of the work. If unsure, 
 ## 7. Pass the gate, then a fresh reviewer
 1. Go down `gates/<role>.md` line by line. For each line, say what you looked at. Fix what fails. Run the checks in `CHECKS.md` that apply.
 2. Start a reviewer that has not seen the work: the `gate-reviewer` agent from this plugin (or, if agents are not offered, a general subagent told to read `agents/gate-reviewer.md` in this plugin and follow it). Give it the path of the gate file, the paths of the project's brand files, the paths of the finished work, and the brief. Do not give it your own opinion of the work.
-   For design and launch, also give it the references named in the brief's aim and ask the two taste questions in `agents/gate-reviewer.md`. A "looks worse" or a "yes, it gives itself away" is a blocker.
+   For design, launch and cut, also give it the references named in the brief's aim and ask the two taste questions in `agents/gate-reviewer.md`. A "looks worse" or a "yes, it gives itself away" is a blocker.
 3. For a build or a website change, also start the specialist reviewers `roles/build.md` names for the kinds of file that changed. They report only.
 4. Fix the blockers, or list each as unverified or declined with a written reason.
 If subagents cannot be started at all in this environment, say so, mark the fresh review as unverified, and ask the owner for a second reader.

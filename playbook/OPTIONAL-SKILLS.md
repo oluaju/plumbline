@@ -59,3 +59,17 @@ Skills that merge branches, deploy, run database pushes or set keys are not used
 | Code-made video | a video framework's own skill | `remotion-best-practices` |
 
 A copywriting skill's "learn from my chats" or anything that reads other sessions is run only when the owner asks.
+
+## Cut
+
+| Step | Kind of skill that helps | Examples of names to look for |
+|---|---|---|
+| Transcribing footage for the paper edit | a transcription skill or tool that runs on this machine | `whisper`, `transcribe` |
+| Making the cut in code from a paper edit | a video framework's own skill | `remotion-best-practices` |
+| Cutting real archive footage into a new film | a film-from-footage skill | `lemo-opuscar` |
+| Sound on a finished cut | a sound design skill using recorded sound | `real-sfx`, `real-sound` |
+| Judging audio you cannot hear | a listening tool | `earshot` |
+| Free licensed music and effects | an open audio search skill | `openverse-audio` |
+| Words in titles and the posting caption | a copywriting skill, then a rewriting skill as a second read | `closer`, `the-humanizer` |
+
+Footage, transcripts and faces stay on this machine unless the owner says yes to a named service. A skill that would upload footage to transcribe or "enhance" it waits for that yes. A skill that generates faces, voices or footage is not used for finished work (rule 5).

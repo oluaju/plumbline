@@ -9,7 +9,7 @@
     {
       "name": "plumbline",
       "source": "./",
-      "description": "/design, /build and /launch, checked against a line before they count as done."
+      "description": "/design, /build, /launch and /cut, checked against a line before they count as done."
     }
   ]
 }
