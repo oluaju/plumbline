@@ -34,6 +34,8 @@ TARGETS = {
 }
 FPS_OK = [23.976, 24, 25, 29.97, 30, 50, 59.94, 60]
 MIN_KBPS = {1080: 8000, 2160: 35000}  # at 24 to 30 fps; high frame rates get 1.5x
+CHANGE = 0.03  # scene score that counts as a picture change: a cut, or a stop-motion step
+HARD = 0.2     # a hard cut; flash frames are looked for only between hard cuts
 
 
 def run(cmd):
@@ -92,7 +94,7 @@ def inside(start, end, holds, slack=0.1):
 def measure(path, dur):
     """One pass: freezes, black, cut times and loudness."""
     vf = ("freezedetect=n=-60dB:d=0.5,blackdetect=d=0.1:pix_th=0.10,"
-          "select='gt(scene,0.3)',showinfo")
+          f"select='gt(scene,{CHANGE})',metadata=print:key=lavfi.scene_score")
     r = run(["ffmpeg", "-hide_banner", "-nostats", "-i", path, "-vf", vf,
              "-af", "ebur128=peak=true", "-f", "null", "-"])
     err = r.stderr
@@ -101,7 +103,8 @@ def measure(path, dur):
     for i, s in enumerate(starts):
         freezes.append((float(s), float(ends[i]) if i < len(ends) else dur))
     blacks = [(float(a), float(b)) for a, b in re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", err)]
-    cuts = [float(t) for t in re.findall(r"Parsed_showinfo.*?pts_time:([\d.]+)", err)]
+    cuts = [(float(t), float(sc)) for t, sc in
+            re.findall(r"pts_time:([\d.]+)\s*\n.*?lavfi\.scene_score=([\d.]+)", err)]
     summary = err.split("Summary:")[-1] if "Summary:" in err else ""
     m_i = re.search(r"I:\s+(-?[\d.]+|-inf) LUFS", summary)
     m_tp = re.search(r"True peak:\s+Peak:\s+(-?[\d.]+|-inf) dBFS", summary)
@@ -173,11 +176,13 @@ def check(path, target, holds, lufs_t, tp_t, sheet_out):
         say("PASS", "no freezes over 0.5 s")
     if not blacks:
         say("PASS", "no black frames")
+    hard = [t for t, sc in cuts if sc >= HARD]
     if fps:
-        short_shots = [(cuts[i], cuts[i + 1]) for i in range(len(cuts) - 1) if (cuts[i + 1] - cuts[i]) * fps < 3]
-        for s, e in short_shots:
-            say("FLAG", f"possible flash frame: cuts at {s:.3f} and {e:.3f} s are under 3 frames apart")
-    say("INFO", f"{len(cuts)} cuts found, {len(cuts) / dur * 60:.1f} a minute" if dur else f"{len(cuts)} cuts found")
+        for i in range(len(hard) - 1):
+            if (hard[i + 1] - hard[i]) * fps < 3:
+                say("FLAG", f"possible flash frame: hard cuts at {hard[i]:.3f} and {hard[i + 1]:.3f} s are under 3 frames apart")
+    times = ", ".join(f"{t:.2f}" for t, _ in cuts[:40])
+    say("INFO", f"{len(cuts)} picture changes ({len(hard)} hard cuts) at: {times}{' ...' if len(cuts) > 40 else ''}")
 
     lt = lufs_t if lufs_t is not None else spec["lufs"]
     tt = tp_t if tp_t is not None else spec["tp"]

@@ -83,7 +83,7 @@ Video needs `ffmpeg` and `ffprobe`. Without them, say so and mark the measured v
 python3 <plugin>/tools/video-check.py --probe footage/*.mp4
 python3 <plugin>/tools/video-check.py --target vertical --holds 0-1.5,12-14 --sheet studio/design/shots/film-sheet.png film_vertical_v1.mp4
 ```
-`--probe` describes each source file for the footage log. `--target` (`vertical`, `landscape`, `square`, `portrait`, `broadcast`, `none`) checks the spec in `video/delivery.md` section 1: size, frame rate, codec, pixel format, colour tags, bitrate and audio, then measures freezes over 0.5 s, black frames, possible flash frames (two cuts under 3 frames apart), integrated loudness and true peak, all in one pass. `--holds` takes the planned holds from the paper edit, so a planned freeze is reported, not flagged. `--lufs` and `--tp` take an owner's written spec. `--sheet` writes a contact sheet of up to 64 frames; look at all of it.
+`--probe` describes each source file for the footage log. `--target` (`vertical`, `landscape`, `square`, `portrait`, `broadcast`, `none`) checks the spec in `video/delivery.md` section 1: size, frame rate, codec, pixel format, colour tags, bitrate and audio, then measures freezes over 0.5 s, black frames, every picture change with its time (a cut, or a stop-motion step), possible flash frames (two hard cuts under 3 frames apart), integrated loudness and true peak, all in one pass. `--holds` takes the planned holds from the paper edit, so a planned freeze is reported, not flagged. `--lufs` and `--tp` take an owner's written spec. `--sheet` writes a contact sheet of up to 64 frames; look at all of it.
 
 ```bash
 python3 <plugin>/tools/caption-check.py --fps 30 film_vertical_v1.srt
