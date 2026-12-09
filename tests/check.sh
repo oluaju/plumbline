@@ -14,7 +14,8 @@ for f in .claude-plugin/plugin.json .claude-plugin/marketplace.json README.md CO
   playbook/templates/STORY.md playbook/templates/REPORT.md playbook/templates/FEEDBACK.md \
   playbook/templates/brand/mission.md playbook/templates/brand/voice.md playbook/templates/brand/look.md \
   playbook/templates/brand/audience.md playbook/templates/brand/positioning.md playbook/templates/brand/references.md \
-  agents/gate-reviewer.md agents/ECC-LICENSE.txt tools/contrast.py tools/scan.py tools/shoot.sh tools/css-audit.py \
+  agents/gate-reviewer.md agents/brand-drafter.md agents/design-critic.md agents/test-writer.md \
+  agents/ECC-LICENSE.txt tools/contrast.py tools/scan.py tools/shoot.sh tools/css-audit.py \
   playbook/design/interaction.md playbook/design/consistency.md playbook/design/app-shell.md; do
   [ -f "$f" ] || bad "missing $f"
 done
@@ -31,6 +32,9 @@ done
 for f in agents/*.md; do
   [ "$(head -1 "$f")" = "---" ] || bad "$f does not start with frontmatter"
   grep -qE '^name: ' "$f" || bad "$f has no name"
+done
+for name in $(grep -hoE 'agents/[a-z0-9-]+\.md' skills/*/SKILL.md playbook/START.md playbook/roles/*.md | sort -u); do
+  [ -f "$name" ] || bad "named but missing: $name"
 done
 
 for h in "## 1. Find the project" "## 2. Read" "## 3. Say what you loaded" "## 4. Set up or fill a missing brand" "## 5. Take the ask" "## 6. Do the job" "## 7. Pass the gate, then a fresh reviewer" "## 8. Report" "## 9. Close out"; do
