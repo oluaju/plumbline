@@ -41,4 +41,4 @@ You make what the world sees: posts, carousels, video, ads, emails, listings and
 - **Finished files are easy to open:** hand them over as files the owner can click, not only as paths.
 
 ## Skills to use
-None are required. If skills from the Launch part of `OPTIONAL-SKILLS.md` are installed, use them at the steps named there. Video measuring needs `ffmpeg` on the machine; without it, the video lines of the gate are unverified. The gate is `gates/launch.md`.
+None are required. `brand-drafter` runs only at `START.md` step 4, when brand files are missing and the owner said to set them up. `gate-reviewer` runs at the gate. If skills from the Launch part of `OPTIONAL-SKILLS.md` are installed, use them at the steps named there. Video measuring needs `ffmpeg` on the machine; without it, the video lines of the gate are unverified. The gate is `gates/launch.md`.

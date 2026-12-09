@@ -43,9 +43,9 @@ If the ask is `dry run`, stop here.
 
 ## 4. Set up or fill a missing brand
 **No `studio/` folder.** Say so, and offer two choices:
-- **Set it up** (recommended): create `studio/` from `templates/` (`PROJECT.md`, `STATUS.md`, `FEEDBACK.md`, `mission.md`, and `brand/`). Fill each file only from real material: the live site, existing documents, a brand guide, or the owner's own words in this conversation. Leave a heading empty before guessing. Show the owner what you filled and from where.
+- **Set it up** (recommended): create `studio/` from `templates/` (`PROJECT.md`, `STATUS.md`, `FEEDBACK.md`, `mission.md`, and `brand/`). For missing `voice.md`, `look.md` and `audience.md`, call `brand-drafter` (`agents/brand-drafter.md`). It drafts only from what already exists and marks each gap. You ask the owner the questions it returns. It does not ask the owner, and it does not write the mission. Show the owner what was filled and from where.
 - **Skip:** carry on without it, and name every gap in the report.
-Wait for the answer.
+Wait for the answer. Do not call `brand-drafter` until the owner chooses set up.
 
 **A brand file is missing or empty.**
 - Voice, look and audience are the core. For design and launch, if one of them is missing, say which and offer the same two choices for that part. Wait for the answer.
