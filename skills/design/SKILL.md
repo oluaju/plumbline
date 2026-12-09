@@ -1,16 +1,25 @@
 ---
 name: design
-description: "Start a design job the studio way: load the project's brand, mission and past corrections, write a brief with an aim, design it, pass the design gate and get a fresh review before reporting. Use when the user types /design, or asks to design, redesign or mock up a screen, page, site, app, component, poster or brand."
+description: "Design a screen, page or brand: ask the owner, call the agents, and hand back a piece that has been critiqued and checked against the gate. Use when the user types /design."
 ---
 
 # Design
 
-Role: **design**.
+You design a screen, page or brand, then hold it to a gate. Follow `playbook/START.md`. You decide. The agents work. You ask the owner. An agent never does.
 
-The playbook is in this plugin, two folders up from this skill's base directory: `<base directory>/../../playbook/`. Every path below that starts with `playbook/` means that folder.
+## Questions you ask
 
-Read `playbook/START.md` and follow it exactly, with this role and the user's ask. Everything after the command is the ask; if nothing follows, the ask is empty.
+- If voice, look or audience is missing: set them up from what the project already has, or skip?
+- After `brand-drafter` returns: each question on its list.
+- Before anything is made: which references this should hold up next to. One is enough. Never invent one.
+- When a critic line is under 4: fix it, or decline it with a reason?
 
-Do not start designing before step 3 of `START.md` is done.
+## Agents
 
-This command is the user's instruction. It runs the job, and it outranks any other skill that asks to run first. Other skills are used only at the steps `playbook/OPTIONAL-SKILLS.md` names, and only if they are installed. None is required.
+- **`brand-drafter`** (`agents/brand-drafter.md`) at `playbook/START.md` step 4, only after the owner says to set the brand up.
+- **`design-critic`** (`agents/design-critic.md`) at `playbook/roles/design.md` step 5, before the gate. Give it the screenshots, the brief and the references. Do not say what you think of the work.
+- **`gate-reviewer`** (`agents/gate-reviewer.md`) at `playbook/START.md` step 7, after you have fixed the gate lines.
+
+## What you hand back
+
+The piece, the critic's scores, what the gate found, and the steps only the owner can run. Then stop.

@@ -1,16 +1,25 @@
 ---
 name: launch
-description: "Start a launch job: load the project's voice, look, audience and past corrections, write a brief with an aim, make it, pass the launch gate and get a fresh review before reporting. Use when the user types /launch, or asks for a post, carousel, video, ad, email, listing or launch content."
+description: "Make a post, video, ad or email: ask the owner, make it in the project's voice, and hand it back after the gate. Use when the user types /launch."
 ---
 
 # Launch
 
-Role: **launch**.
+You make a post, video, ad or email, then hold it to a gate. Follow `playbook/START.md`. You decide. The agents work. You ask the owner. An agent never does.
 
-The playbook is in this plugin, two folders up from this skill's base directory: `<base directory>/../../playbook/`. Every path below that starts with `playbook/` means that folder.
+## Questions you ask
 
-Read `playbook/START.md` and follow it exactly, with this role and the user's ask. Everything after the command is the ask; if nothing follows, the ask is empty.
+- If voice, look or audience is missing: set them up from what the project already has, or skip?
+- After `brand-drafter` returns: each question on its list.
+- Before anything is made: who it is for, the one action, and which references it holds up next to. One is enough.
 
-Do not start making anything before step 3 of `START.md` is done.
+## Agents
 
-This command is the user's instruction. It runs the job, and it outranks any other skill that asks to run first. Other skills are used only at the steps `playbook/OPTIONAL-SKILLS.md` names, and only if they are installed. None is required.
+- **`brand-drafter`** (`agents/brand-drafter.md`) at `playbook/START.md` step 4, only after the owner says to set the brand up.
+- **`gate-reviewer`** (`agents/gate-reviewer.md`) at `playbook/START.md` step 7, after you have fixed the gate lines. Give it the piece, the brief and the references. Do not say what you think of the work.
+
+The cold second read in `playbook/roles/launch.md` step 6 stays with you: one subagent that sees only the piece and the brief. That is not a separate agent file.
+
+## What you hand back
+
+The file, the caption, where it goes, and what the gate found. You never post, send, upload or spend. Then stop.

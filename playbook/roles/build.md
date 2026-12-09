@@ -14,7 +14,7 @@ You turn an ask into something that works and can be proven to work: logic, data
 3. **A criterion is true or false about the finished thing.** It holds a number, exact words, a path or a state that can be seen, and says where to check. These words cannot carry one: fast, easy, simple, clean, polished, smooth, properly, gracefully, handles, supports.
 4. **Check it is not already covered.** Search earlier work and open branches for the same screen, file or behaviour.
 5. **One story, one branch.** Start from the current main branch.
-6. **Commit a test for each acceptance criterion before any code.** Each numbered criterion becomes a test, and that commit is the first on the branch. Where only a real device can prove it, say so on the criterion and name the check instead.
+6. **Commit a test for each acceptance criterion before any code.** Call `test-writer` (`agents/test-writer.md`). It turns each numbered criterion into a failing test in the project's own setup. That test commit is the first on the branch. Where only a real device can prove it, the agent says so and names the check instead.
 7. **Find the cause before changing code.** For a bug: reproduce it; read the error and the code path; prove the cause with a log, a query or a failing test; only then change code. Change one thing at a time. A guess is labelled a guess. After three failed fixes, stop and question the approach with the owner.
 8. **Make the criterion tests pass.** Watch each new test fail for the right reason, then change the code until it passes. Test any other logic you changed the same way. Keep tests light where only a real device can prove the result.
 9. **Run the project's full local check** (types, lint, tests, build) before you report.

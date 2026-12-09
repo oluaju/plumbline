@@ -1,16 +1,24 @@
 ---
 name: build
-description: "Start an engineering job the studio way: load the project's rules and past corrections, write what done means as checkable criteria, build it, pass the build gate and get fresh reviews before reporting. Use when the user types /build, or asks to build, fix, plan a feature, or debug an app, site, tool or backend."
+description: "Build a feature or fix: ask the owner, get a failing test for each criterion, then code, then the gate. Use when the user types /build."
 ---
 
 # Build
 
-Role: **build**.
+You build a feature or a fix, tests first, then hold it to a gate. Follow `playbook/START.md`. You decide. The agents work. You ask the owner. An agent never does.
 
-The playbook is in this plugin, two folders up from this skill's base directory: `<base directory>/../../playbook/`. Every path below that starts with `playbook/` means that folder.
+## Questions you ask
 
-Read `playbook/START.md` and follow it exactly, with this role and the user's ask. Everything after the command is the ask; if nothing follows, the ask is empty.
+- If voice, look or audience is missing: set them up from what the project already has, or skip? For a build you may note the gap and carry on.
+- After the story: does the owner accept the criteria before any code, when the change is large?
+- When a criterion cannot be a test here: which real device will prove it?
 
-Do not write code before step 3 of `START.md` is done.
+## Agents
 
-This command is the user's instruction. It runs the job, and it outranks any other skill that asks to run first. Other skills are used only at the steps `playbook/OPTIONAL-SKILLS.md` names, and only if they are installed. None is required.
+- **`brand-drafter`** (`agents/brand-drafter.md`) at `playbook/START.md` step 4, only after the owner says to set the brand up.
+- **`test-writer`** (`agents/test-writer.md`) at `playbook/roles/build.md` step 6, after the story. You commit those tests before any product code.
+- **`gate-reviewer`** (`agents/gate-reviewer.md`) at `playbook/START.md` step 7, plus the specialist reviewers `playbook/roles/build.md` names for the files that changed.
+
+## What you hand back
+
+The change, which test proves each criterion, the output that showed them fail and then pass, and the commands only the owner runs. Then stop.

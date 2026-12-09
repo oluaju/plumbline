@@ -2,15 +2,17 @@
 
 By [O. Arowolaju](https://oluaju.com). Built and used at The Tentmakers.
 
-A plumb line is the weighted string a builder hangs to check that a wall is true. Plumbline does that for your work: every job is checked against a written line before it counts as done. The name also comes from Amos 7, where God holds up a plumb line to see what is true.
+Plumbline checks every job against a written line before it counts as done. You type `/design`. A team briefs, designs, critiques and checks it against a gate before you see it.
 
-Three commands for Claude Code that run design, engineering and marketing work the way a careful studio does:
+A plumb line is the weighted string a builder hangs to check that a wall is true. The name also comes from Amos 7, where God holds up a plumb line to see what is true.
 
-- **`/design`** for screens, pages, sites, apps, components, posters and brands.
-- **`/build`** for features, fixes and bugs in apps, sites, tools and backends.
-- **`/launch`** for posts, carousels, video, ads, emails, listings and launch content.
+| Command | You type it for | Who does the work |
+|---|---|---|
+| `/design` | a screen, page, site, app or brand | `brand-drafter` when the brand is missing, then `design-critic`, then `gate-reviewer` |
+| `/build` | a feature, a fix or a bug | `brand-drafter` when the brand is missing, then `test-writer`, then `gate-reviewer` and the code reviewers for what changed |
+| `/launch` | a post, video, ad, email or listing | `brand-drafter` when the brand is missing, then `gate-reviewer` |
 
-Every job follows the same nine steps: find the project, read its brand and past corrections, say what was loaded, fill any missing brand files from real material, write a brief with a clear finish line, do the work, pass a written gate, get a review from an agent that has not seen the work, and report. Then stop.
+You talk to the command. It asks you the questions. Each agent does one job and reports back. An agent does not ask you, and it does not start another agent.
 
 It works on its own. No other skills, plugins or services are needed. If you have design, copy or debugging skills installed, the playbook uses them at named steps; if not, its own method covers every step.
 
@@ -87,7 +89,9 @@ studio/
 
 Corrections that hold across all your projects go to `~/.claude/studio/FEEDBACK.md`.
 
-## What is inside
+## How it works inside
+
+The commands are the front door. The files below are the instructions the agents follow.
 
 ```
 skills/            /design, /build, /launch
@@ -103,7 +107,7 @@ playbook/
   FRAMEWORKS.md    marketing frameworks and when to use each
   OPTIONAL-SKILLS.md  skills that help if installed, and the rules when they disagree
   templates/       project, status, brief, story, report, feedback, brand files
-agents/            gate-reviewer plus seven read-only code reviewers
+agents/            brand-drafter, design-critic, test-writer, gate-reviewer, plus seven code reviewers
 tools/             contrast.py, scan.py, css-audit.py, shoot.sh
 examples/          a practice project, plus three finished pieces
 tests/check.sh     checks the plugin's own shape
