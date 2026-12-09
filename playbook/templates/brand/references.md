@@ -1,6 +1,6 @@
 # References: <project name>
 
-The bar this brand's work is held to. Every design and launch job reads this before making anything, and the fresh critic compares the finished work against it.
+The bar this brand's work is held to. Every design, launch and cut job reads this before making anything, and the fresh critic compares the finished work against it.
 
 Fill it from real material: pieces the owner points to, the client's own best work, and our work the owner approved. Never from a guess. Take the idea and the craft from a reference, never its pictures, words or look wholesale.
 

@@ -1,6 +1,6 @@
 # Feedback: <project name, or "studio" for the studio log>
 
-Corrections from the owner. Every session reads this before design, build or launch work. Newest first.
+Corrections from the owner. Every session reads this before design, build, launch or cut work. Newest first.
 
 - A project's log lives at `studio/FEEDBACK.md` and holds corrections about that project's brand, product or audience.
 - The studio log lives at `~/.claude/studio/FEEDBACK.md` and holds corrections about craft or how to work, in every project.
@@ -11,7 +11,7 @@ Write an entry the moment the owner corrects, rejects or states a preference, be
 ```
 ## YYYY-MM-DD: <the rule, one line>
 Said: "<the owner's words, quoted exactly>"
-Applies to: design | build | launch | all
+Applies to: design | build | launch | cut | all
 Source: <the session or file it came from>
 ```
 

@@ -29,13 +29,13 @@ claude plugin validate .
 
 `claude plugin validate .` warns that the plugin has no icon. That warning is expected. Any other failure is not.
 
-You need Python 3. `tools/contrast.py`, `tools/scan.py` and `tools/css-audit.py` use the standard library only.
+You need Python 3. Every tool in `tools/` uses the standard library only. `tests/check.sh` runs the video tools on generated clips when `ffmpeg` is installed, and skips that part when it is not.
 
 ## Writing
 
 Write like you are texting a smart stranger. No em dashes. No hype. Do not invent numbers, quotes, names or results. Do not add a path from your own machine, a private email, or a client's name.
 
-`/design`, `/build` and `/launch` stay a set. A change to a command belongs in its skill, its role guide, and its gate: `skills/`, `playbook/roles/` and `playbook/gates/`.
+`/design`, `/build`, `/launch` and `/cut` stay a set. A change to a command belongs in its skill, its role guide, and its gate: `skills/`, `playbook/roles/` and `playbook/gates/`.
 
 If you change a number in a design guide, check it against the ratio or timing that page claims.
 

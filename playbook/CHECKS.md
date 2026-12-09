@@ -77,7 +77,20 @@ A line under 4 is fixed, or declined with a written reason (a critic's ask can b
 
 ## 5. Video
 
-Video needs `ffmpeg`. The freeze, loudness and seam checks are in `MOTION.md` section 5. Without `ffmpeg`, say so and mark those gate lines unverified.
+Video needs `ffmpeg` and `ffprobe`. Without them, say so and mark the measured video lines of the gate unverified. Measure the final encoded file, never the timeline.
+
+```bash
+python3 <plugin>/tools/video-check.py --probe footage/*.mp4
+python3 <plugin>/tools/video-check.py --target vertical --holds 0-1.5,12-14 --sheet studio/design/shots/film-sheet.png film_vertical_v1.mp4
+```
+`--probe` describes each source file for the footage log. `--target` (`vertical`, `landscape`, `square`, `portrait`, `broadcast`, `none`) checks the spec in `video/delivery.md` section 1: size, frame rate, codec, pixel format, colour tags, bitrate and audio, then measures freezes over 0.5 s, black frames, possible flash frames (two cuts under 3 frames apart), integrated loudness and true peak, all in one pass. `--holds` takes the planned holds from the paper edit, so a planned freeze is reported, not flagged. `--lufs` and `--tp` take an owner's written spec. `--sheet` writes a contact sheet of up to 64 frames; look at all of it.
+
+```bash
+python3 <plugin>/tools/caption-check.py --fps 30 film_vertical_v1.srt
+```
+It flags captions with more than 2 lines, a line over 42 characters, a reading speed over 17 characters a second, under 0.83 s or over 7 s on screen, overlaps, gaps under 2 frames, and em dashes. It cannot hear: read along with the audio once to check the words match.
+
+The seam and seek checks for drawn or looping motion are in `MOTION.md` section 5. Each flag is fixed or kept with a written reason. Then watch it all, with sound and muted.
 
 ## 6. Build checks
 
