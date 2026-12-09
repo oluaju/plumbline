@@ -14,6 +14,20 @@ A plumb line is the weighted string a builder hangs to check that a wall is true
 
 You talk to the command. It asks you the questions. Each agent does one job and reports back. An agent does not ask you, and it does not start another agent.
 
+## See it
+
+A screen, a tool and a reel. The words are from this page. The colours belong to the example, not to a client.
+
+![Screen: the line, the three commands, and Install](examples/visual/screen-1440.png)
+
+![Tool: ink on paper, measured at 15.60 to 1](examples/visual/tool-1440.png)
+
+![Reel: the held frame](examples/visual/reel-1440.png)
+
+- Screen: `examples/visual/screen/index.html`
+- Tool: `examples/visual/tool/index.html` (`node test_contrast.js` from that folder)
+- Reel: `examples/visual/reel/index.html` (plays once, then holds, no sound)
+
 It works on its own. No other skills, plugins or services are needed. If you have design, copy or debugging skills installed, the playbook uses them at named steps; if not, its own method covers every step.
 
 ## What it is good at
@@ -109,7 +123,7 @@ playbook/
   templates/       project, status, brief, story, report, feedback, brand files
 agents/            brand-drafter, design-critic, test-writer, gate-reviewer, plus seven code reviewers
 tools/             contrast.py, scan.py, css-audit.py, shoot.sh
-examples/          a practice project, plus three finished pieces
+examples/          a practice project, three bakery pieces, and a screen, a tool and a reel
 tests/check.sh     checks the plugin's own shape
 ```
 

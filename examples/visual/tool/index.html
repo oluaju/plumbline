@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contrast</title>
+  <link rel="stylesheet" href="../look.css">
+</head>
+<body>
+  <main class="sheet tool">
+    <div class="plumb" aria-hidden="true">
+      <span class="cord"></span>
+      <span class="bob"></span>
+    </div>
+    <div>
+      <p class="kicker">Tool</p>
+      <h1>Contrast</h1>
+      <p class="lede">Measure two colours. Normal text needs 4.5 to 1. Large text needs 3 to 1.</p>
+      <div class="tool-grid">
+        <form>
+          <label class="field">Text colour
+            <input id="fg" name="fg" value="#1C1612" autocomplete="off" spellcheck="false">
+          </label>
+          <label class="field">Background
+            <input id="bg" name="bg" value="#F3EFE6" autocomplete="off" spellcheck="false">
+          </label>
+          <button class="btn" type="submit">Measure</button>
+        </form>
+        <div class="pane">
+          <p class="sample" id="sample">Check the wall is true.</p>
+          <p class="result" id="result">15.60:1. Normal text: pass. Large text: pass.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="contrast-check.js"></script>
+  <script>
+    var fg = document.querySelector("#fg");
+    var bg = document.querySelector("#bg");
+    var sample = document.querySelector("#sample");
+    var result = document.querySelector("#result");
+
+    function measure() {
+      var a = parseColour(fg.value);
+      var b = parseColour(bg.value);
+      if (!a || !b) {
+        result.textContent = "Not a colour.";
+        return;
+      }
+      var value = contrastRatio(a, b);
+      var text = (Math.round(value * 100) / 100).toFixed(2);
+      var normal = value >= 4.5 ? "pass" : "fail";
+      var large = value >= 3 ? "pass" : "fail";
+      sample.style.color = fg.value;
+      sample.style.backgroundColor = bg.value;
+      result.textContent = text + ":1. Normal text: " + normal + ". Large text: " + large + ".";
+    }
+
+    document.querySelector("form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      measure();
+    });
+    fg.addEventListener("input", measure);
+    bg.addEventListener("input", measure);
+    measure();
+  </script>
+</body>
+</html>
