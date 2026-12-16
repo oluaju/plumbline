@@ -16,14 +16,37 @@ You turn an ask into something that works and can be proven to work: logic, data
 5. **One story, one branch.** Start from the current main branch.
 6. **Commit a test for each acceptance criterion before any code.** Call `test-writer` (`agents/test-writer.md`). It turns each numbered criterion into a failing test in the project's own setup. That test commit is the first on the branch. Where only a real device can prove it, the agent says so and names the check instead.
 7. **Find the cause before changing code.** For a bug: reproduce it; read the error and the code path; prove the cause with a log, a query or a failing test; only then change code. Change one thing at a time. A guess is labelled a guess. After three failed fixes, stop and question the approach with the owner.
-8. **Make the criterion tests pass.** Watch each new test fail for the right reason, then change the code until it passes. Test any other logic you changed the same way. Keep tests light where only a real device can prove the result.
-9. **Run the project's full local check** (types, lint, tests, build) before you report.
-10. **Report** with every step that needs the owner spelled out as a command.
-11. **After it is live, check the release.** Did each criterion hold on the live product, and what did real users run into? Write one line in `studio/STATUS.md` or the report, so the next story starts from what happened. If nothing shipped, write not applicable and one reason.
+8. **Make the criterion tests pass, inside three exits.** Watch each new test fail for the right reason, then change the code until it passes. Test any other logic you changed the same way. Keep tests light where only a real device can prove the result. The loop ends at the first of:
+   - **Success:** every criterion test and the project's full check pass.
+   - **Budget:** three attempts at the same failing check.
+   - **Stall:** the same result twice in a row. Stop changing the code and change the plan, or report.
+   Never edit a criterion test to make it pass. If a criterion is wrong, stop and say so; the test changes only with the owner's OK or a reviewer's, and the reason goes in the report. `tools/judge-intact.sh` checks this.
+   Every failure, in notes and the report, is written as **Expected / Saw / Where to look / Already tried**, never only "failed".
+9. **Keep the story's Progress block current** (`templates/STORY.md`): goal, tried, known, next, never. Update it at every stop, so a fresh session starts from the real state instead of repeating dead ends. A new session on a story reads it first.
+10. **Run the project's full local check** (types, lint, tests, build) and `tools/judge-intact.sh` before you report.
+11. **Report** which exit the loop took, with every step that needs the owner spelled out as a command.
+12. **After it is live, check the release.** Did each criterion hold on the live product, and what did real users run into? Write one line in `studio/STATUS.md` or the report, so the next story starts from what happened. If nothing shipped, write not applicable and one reason.
 
 A new request during a build is never slipped in. Say which it is: already in the story, a defect against a criterion, or new. For new, the owner picks: in, next, or trade.
 
 **A screen nobody has drawn yet** is a design job first: run its design steps (`roles/design.md` steps 3 to 6) before building it.
+
+## Gates priced by undo
+What decides who signs off is how hard the action is to undo, not how sure the agent is.
+
+| Undo | Examples | Goes ahead when |
+|---|---|---|
+| Easy | a commit on a work branch, a local file, pushing your own work branch | the checks pass |
+| Cleanup | opening a PR, a preview deploy, a change other sessions will build on | the checks pass, the report is written and a reviewer that did not build it has read it |
+| None | merging, pushing main, a production deploy, a migration or database push, deleting branches or data, sending a message, spending money, an app store submission | the owner says yes, for this action |
+
+The "None" row is enforced outside the model too: Plumbline's hook (`hooks/guard-no-undo.py`) turns those commands into a question for the owner. The model proposes; the owner decides.
+
+## Rules are written twice
+A rule that matters lives once as words the agent reads and once as something it cannot get around: a hook, a permission, a test or a check script. When the owner corrects something twice, it moves from the feedback log into one of those.
+
+## Decay check
+On each model upgrade, take one rule, hook, check or skill step at a time, turn it off on a branch and rerun a known story. If the result is as good or better, delete it. If worse, keep it and write why in `studio/FEEDBACK.md`.
 
 ## What good looks like
 - **Passing unit tests are not proof.** Take the journey a real person takes: signed out, in a private window, on the published site or the release build.
