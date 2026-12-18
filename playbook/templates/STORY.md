@@ -26,3 +26,14 @@ Each one true or false about the finished thing, with a number, exact words, a p
 
 ## QA
 The journey to run (signed out, private window, real device or published preview), and who can run it.
+
+## Progress
+Updated at every stop. A new session on this story reads this first.
+- Goal: the one line above, and which criteria pass now.
+- Tried: what was done, with the result as Expected / Saw.
+- Known: facts found on the way (causes, limits, where things live).
+- Next: the one next step.
+- Never: dead ends and anything that must not be done again, with why.
+
+## Exit
+Success, budget (three attempts at one check) or stall (the same result twice). Which, and what happens next.

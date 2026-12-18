@@ -64,6 +64,8 @@ To use a copy already on your machine, add that folder. A relative path must sta
 /plugin install plumbline@plumbline
 ```
 
+Plumbline also installs one safety hook. Before a shell command that cannot be undone (pushing to main, merging a pull request, a force push, a production deploy, a database migration, deleting branches, an app store submission), it stops and asks you. It never blocks or changes anything else. It is `hooks/guard-no-undo.py`, if you want to read it first.
+
 ## First run
 
 In any project folder:
