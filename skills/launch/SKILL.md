@@ -1,11 +1,22 @@
 ---
 name: launch
-description: "Make a post, video, ad or email: ask the owner, make it in the project's voice, and hand it back after the gate. Use when the user types /launch."
+description: "Make a post, carousel, ad, email, listing or product film: ask the owner, make it in the project's voice, and hand it back after the gate. Use when the user types /launch."
 ---
 
 # Launch
 
-You make a post, video, ad or email, then hold it to a gate. Follow `playbook/START.md`. You decide. The agents work. You ask the owner. An agent never does.
+You make a post, carousel, ad, email, listing or product film, then hold it to a gate. Follow `playbook/START.md`. You decide. The agents work. You ask the owner. An agent never does.
+
+## Kinds of job
+
+Work out the kind from the ask, and say which one you took. If it could be two, ask.
+
+| Kind | For example | Also follow |
+|---|---|---|
+| Post, carousel, ad, email or listing | `/launch a post for the new menu` | nothing more |
+| Product film: a short video made from the real product's screens | `/launch film for the booking app` | `playbook/film/GUIDE.md`, from the first question on |
+
+A film has two extra stops for the owner: the song, and the shot table before anything is built.
 
 ## Questions you ask
 

@@ -1,0 +1,80 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>What time's the bread? A practice film for the made-up Corner Bakery</title>
+<style>
+  :root { --flour: #F4EFE6; --crust: #2B1D14; --ember: #B4441C; --oat: #D9CBB3; }
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1080px; height: 1920px; overflow: hidden; position: relative; font-family: Georgia, serif; }
+  .shot { position: absolute; inset: 0; overflow: hidden; }
+  #ask, #seven { display: grid; place-content: center; color: var(--flour); }
+  #ask { background: var(--crust); font-size: 190px; line-height: 1.05; padding: 0 90px; }
+  #ask span { display: block; }
+  #seven { background: var(--ember); font-size: 440px; text-align: center; }
+  #phone { background: var(--oat); }
+  #device { position: absolute; left: 0; top: 0; width: 426px; height: 898px; border-radius: 62px; background: var(--crust); transform-origin: 0 0; }
+  #screen { position: absolute; left: 12px; top: 12px; width: 402px; height: 874px; border-radius: 50px; }
+  #tap { position: absolute; width: 44px; height: 44px; margin: -22px; border-radius: 50%; background: var(--crust); }
+  #end { background: var(--flour); color: var(--crust); display: grid; place-content: center; justify-items: center; gap: 70px; font-size: 150px; text-align: center; line-height: 1.1; }
+  #end b { font: 600 96px/1 -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ember); }
+</style>
+<div class="shot" id="ask"><div><span>What</span><span>time's</span><span>the</span><span>bread?</span></div></div>
+<div class="shot" id="seven"><div>At 7.</div></div>
+<div class="shot" id="phone"><div id="device"><img id="screen" src="captures/home.png" alt=""><i id="tap"></i></div></div>
+<div class="shot" id="end"><div>Corner<br>Bakery</div><b>Pre-order</b></div>
+<script>
+// Everything reads from these tables. Times are seconds, on a 120 bpm beat (one beat is 0.5 s).
+const FPS = 30, LENGTH = 14;
+const SHOTS = [["ask", 0], ["seven", 3], ["phone", 4], ["phone", 8], ["end", 10]];
+const WORDS = [0, 0.5, 1, 1.5];                       // when each word of the question lands
+const TAP = 8.5;                                      // the finger lands on Pre-order
+// The camera: at time t, this point of the screen (in points) sits at the middle of the frame, at this scale.
+const CAMERA = {
+  2: [[4, 201, 437, 1.75], [8, 201, 400, 1.95]],
+  3: [[8, 201, 455, 2.38], [9, 201, 455, 2.5], [9.5, 201, 560, 2.5], [10, 201, 566, 2.5]],
+};
+window.__film = { width: 1080, height: 1920, fps: FPS, frames: LENGTH * FPS };
+
+const $ = (id) => document.getElementById(id);
+const clamp = (x) => Math.min(1, Math.max(0, x));
+const ease = (x) => 1 - Math.pow(1 - clamp(x), 3);
+let button;
+window.__ready = (async () => {
+  button = (await (await fetch("captures/home.json")).json())[".preorder"];
+  $("tap").style.left = 12 + button.x + button.width / 2 + "px";
+  $("tap").style.top = 12 + button.y + button.height / 2 + "px";
+  await $("screen").decode();
+  await document.fonts.ready;
+})();
+
+function camera(keys, t) {
+  let i = keys.findIndex((k) => k[0] > t);
+  if (i < 0) i = keys.length - 1;
+  i = Math.max(1, i);
+  const [a, b] = [keys[i - 1], keys[i]], p = clamp((t - a[0]) / (b[0] - a[0])), e = p * p * (3 - 2 * p);
+  return [1, 2, 3].map((k) => a[k] + (b[k] - a[k]) * e);
+}
+
+window.__seekFrame = (n) => {
+  const t = n / FPS;
+  let s = SHOTS.length - 1;
+  while (SHOTS[s][1] > t + 1e-6) s--;
+  for (const el of document.querySelectorAll(".shot")) el.style.display = "none";
+  $(SHOTS[s][0]).style.display = "";
+  const since = t - SHOTS[s][1];
+
+  if (s === 0) [...$("ask").querySelectorAll("span")].forEach((w, i) => {
+    const p = i ? ease((t - WORDS[i] + 0.034) / 0.3) : 1; // the first word is there on frame 0
+    w.style.opacity = p;
+    w.style.transform = `translateY(${(1 - p) * 50 - t * 8}px)`;
+  });
+  if (s === 1) $("seven").firstElementChild.style.transform = `scale(${1 + since * 0.05})`;
+  if (CAMERA[s]) {
+    const [x, y, z] = camera(CAMERA[s], t);
+    $("device").style.transform = `translate(${540 - (x + 12) * z}px, ${960 - (y + 12) * z}px) scale(${z})`;
+    const down = clamp((t - TAP + 0.2) / 0.2), up = clamp((t - TAP - 0.1) / 0.3);
+    $("tap").style.opacity = s === 3 ? 0.45 * down * (1 - up) : 0;
+    $("tap").style.transform = `scale(${1.6 - 0.6 * down + up * 0.8})`;
+  }
+  if (s === 4) $("end").firstElementChild.style.transform = `scale(${1 + since * 0.012})`;
+};
+</script>

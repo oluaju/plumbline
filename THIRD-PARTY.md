@@ -17,3 +17,10 @@ Each file names its sources at the end. Nothing below is quoted at length or rep
 
 ## Method notes
 - `playbook/roles/design.md` takes method from the Juice plugin's public skill text (writing down a screen's system before extending it, carrying a look into other formats, changing only what was asked), in our own words.
+
+## Tools the product film kind uses
+None of these are included in this repo. You install them, and each keeps its own licence.
+- Playwright: https://github.com/microsoft/playwright (Apache-2.0)
+- FFmpeg: https://github.com/FFmpeg/FFmpeg (see its `LICENSE.md`)
+- NumPy: https://github.com/numpy/numpy (see its `LICENSE.txt`)
+- Tesseract, optional: https://github.com/tesseract-ocr/tesseract (Apache-2.0)

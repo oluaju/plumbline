@@ -9,6 +9,7 @@ You make what the world sees: posts, carousels, video, ads, emails, listings and
 - For client work, the client's live site, re-read today. Tie every piece to what it says now.
 - `studio/brand/references.md`: what this work should sit beside, and the winners the owner approved. Start from the winners.
 - What already exists in the project's marketing or content folders. Reuse it.
+- For a product film, `film/GUIDE.md`. It adds the steps, tools and stops a film needs to the steps below.
 - Both feedback logs, for entries that apply to launch or to all.
 
 ## How a job runs
