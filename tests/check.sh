@@ -16,7 +16,11 @@ for f in .claude-plugin/plugin.json .claude-plugin/marketplace.json README.md CO
   playbook/templates/brand/audience.md playbook/templates/brand/positioning.md playbook/templates/brand/references.md \
   agents/gate-reviewer.md agents/brand-drafter.md agents/design-critic.md agents/test-writer.md \
   agents/ECC-LICENSE.txt tools/contrast.py tools/scan.py tools/shoot.sh tools/css-audit.py \
-  playbook/design/interaction.md playbook/design/consistency.md playbook/design/app-shell.md; do
+  playbook/design/interaction.md playbook/design/consistency.md playbook/design/app-shell.md \
+  playbook/film/GUIDE.md playbook/film/craft.md playbook/film/sound.md playbook/film/critic.md \
+  playbook/templates/film/TREATMENT.md playbook/templates/film/SOUND.md playbook/templates/film/CRITIQUE.md \
+  tools/film/browser.mjs tools/film/capture.mjs tools/film/render.mjs tools/film/master.py tools/film/gate.py \
+  examples/film/film.html examples/film/captures/home.png examples/film/captures/home.json; do
   [ -f "$f" ] || bad "missing $f"
 done
 
@@ -55,7 +59,7 @@ for f in playbook/gates/*.md; do
 done
 
 # every playbook file named in backticks exists
-for name in $(grep -rhoE '`(roles|gates|templates|design)/[A-Za-z/._-]+\.md`|`(START|RULES|CHECKS|OPTIONAL-SKILLS|PRINCIPLES|MOTION|FRAMEWORKS)\.md`' playbook skills | tr -d '`' | sort -u); do
+for name in $(grep -rhoE '`(roles|gates|templates|design|film)/[A-Za-z/._-]+\.md`|`(START|RULES|CHECKS|OPTIONAL-SKILLS|PRINCIPLES|MOTION|FRAMEWORKS)\.md`' playbook skills | tr -d '`' | sort -u); do
   [ -f "playbook/$name" ] || bad "named but missing: playbook/$name"
 done
 
@@ -80,6 +84,8 @@ printf 'Fresh bread at 7.\n' > /tmp/sp-ok.txt; python3 tools/scan.py /tmp/sp-ok.
 printf 'Lorem ipsum\n' > /tmp/sp-bad.txt; python3 tools/scan.py /tmp/sp-bad.txt >/dev/null && bad "scan.py misses lorem ipsum"
 printf '.a{font-size:15px;transition:all .3s}\n' > /tmp/sp-bad.css; python3 tools/css-audit.py /tmp/sp-bad.css >/dev/null && bad "css-audit.py misses a raw font size"
 printf ':root{--t:16px}.a{font-size:var(--t)}\n' > /tmp/sp-ok.css; python3 tools/css-audit.py /tmp/sp-ok.css >/dev/null || bad "css-audit.py flags clean CSS"
+for f in tools/film/*.py; do python3 -c 'import ast,sys; ast.parse(open(sys.argv[1]).read())' "$f" || bad "$f does not parse"; done
+if command -v node >/dev/null; then for f in tools/film/*.mjs; do node --check "$f" || bad "$f does not parse"; done; fi
 rm -f /tmp/sp-bad.css /tmp/sp-ok.css
 rm -f /tmp/sp-ok.txt /tmp/sp-bad.txt
 

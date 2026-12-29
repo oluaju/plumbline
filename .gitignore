@@ -1,1 +1,7 @@
 .DS_Store
+
+node_modules/
+examples/film/package-lock.json
+examples/film/*.mp4
+examples/film/*.wav
+examples/film/gate*

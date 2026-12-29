@@ -10,7 +10,7 @@ A plumb line is the weighted string a builder hangs to check that a wall is true
 |---|---|---|
 | `/design` | a screen, page, site, app or brand | `brand-drafter` when the brand is missing, then `design-critic`, then `gate-reviewer` |
 | `/build` | a feature, a fix or a bug | `brand-drafter` when the brand is missing, then `test-writer`, then `gate-reviewer` and the code reviewers for what changed |
-| `/launch` | a post, video, ad, email or listing | `brand-drafter` when the brand is missing, then `gate-reviewer` |
+| `/launch` | a post, carousel, ad, email, listing or product film | `brand-drafter` when the brand is missing, then `gate-reviewer` |
 
 You talk to the command. It asks you the questions. Each agent does one job and reports back. An agent does not ask you, and it does not start another agent.
 
@@ -80,6 +80,7 @@ The session says what it found and stops. On your first real job in a new projec
 /design the pricing page
 /build add a password reset email
 /launch a post for the new menu
+/launch film for the booking app
 ```
 
 To see it on a filled-in project first, open `examples/corner-bakery/` (a made-up bakery) and run the commands there.
@@ -89,6 +90,14 @@ Three finished pieces from that same bakery are in `examples/showcase/`. Only fa
 - Design: `examples/showcase/design/index.html`
 - Build: `examples/showcase/build/` (`node test_bake.js`)
 - Launch: `examples/showcase/launch/post.html`
+
+## Make a product film
+
+`/launch film` turns your product's real screens into a short video with music. It asks you to pick a song and to say yes to the shot table, then captures the screens, builds the film, renders it and measures it. The method, and links to every tool it uses, are in `playbook/film/GUIDE.md`. A practice film you can render yourself is in `examples/film/`.
+
+![Practice film: one frame from each shot](examples/film/shots.jpg)
+
+The songs are yours to choose and license. None come with Plumbline.
 
 ## What it creates in your project
 
@@ -119,13 +128,14 @@ playbook/
   CHECKS.md        how to run each check with only this plugin
   design/          interaction, consistency and app-shell guides, each ending in a checklist
   PRINCIPLES.md    design principles that can be checked
+  film/            how a product film is made: the guide, the picture and sound bars, the critic
   MOTION.md        numbers and checks for anything that moves
   FRAMEWORKS.md    marketing frameworks and when to use each
   OPTIONAL-SKILLS.md  skills that help if installed, and the rules when they disagree
   templates/       project, status, brief, story, report, feedback, brand files
 agents/            brand-drafter, design-critic, test-writer, gate-reviewer, plus seven code reviewers
-tools/             contrast.py, scan.py, css-audit.py, shoot.sh
-examples/          a practice project, three bakery pieces, and a screen, a tool and a reel
+tools/             contrast.py, scan.py, css-audit.py, shoot.sh, and film/ (capture, render, master, gate)
+examples/          a practice project, three bakery pieces, a practice film, and a screen, a tool and a reel
 tests/check.sh     checks the plugin's own shape
 ```
 
@@ -135,6 +145,7 @@ tests/check.sh     checks the plugin's own shape
 - Python 3 for `tools/contrast.py`, `tools/scan.py` and `tools/css-audit.py` (standard library only).
 - For screenshots: a browser tool in your session, or Chrome, Chromium or Edge for `tools/shoot.sh`. Without either, the screenshot lines are marked unverified and you are asked for screenshots.
 - For video checks: `ffmpeg`. Without it, those lines are marked unverified.
+- For product films: Node 18 or later, Playwright, NumPy, `ffmpeg` and Chrome or Chromium. Tesseract is optional.
 
 ## Words it uses
 

@@ -77,7 +77,7 @@ A line under 4 is fixed, or declined with a written reason (a critic's ask can b
 
 ## 5. Video
 
-Video needs `ffmpeg`. The freeze, loudness and seam checks are in `MOTION.md` section 5. Without `ffmpeg`, say so and mark those gate lines unverified.
+Video needs `ffmpeg`. The freeze, loudness and seam checks are in `MOTION.md` section 5. Without `ffmpeg`, say so and mark those gate lines unverified. For a product film, also run `tools/film/gate.py` as `film/GUIDE.md` step 8 shows. It needs NumPy.
 
 ## 6. Build checks
 
