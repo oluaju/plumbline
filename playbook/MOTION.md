@@ -91,6 +91,30 @@ Report each check with its number, never "looks good".
 - **Lock the style before the full build** with examples of what we like (the project's `studio/brand/references.md`). Left alone, the model adds labels and subheads nobody asked for; the Bans line keeps them out.
 - **Agent teams:** each agent gets its own brief, limits are numbers ("at most 2 render processes"), and the reviewer built nothing.
 
+## 7. A launch film shape that worked
+
+From one 28-second vertical app film its owner approved after an earlier version was thrown away. One film is an example, not a law: use the shape when it fits the brief.
+
+1. **The owner hears and picks the song before anything is built.** Then every picture change is timed to it.
+2. **Open on a tension the viewer knows,** already moving in frame 0. Build it on the beat, then twice as fast, until it fills the screen.
+3. **Take everything away.** Black and silence for about 2 seconds, one short question. The product arrives as the song returns on its own downbeat.
+4. **Show the whole device, being used.** Real screens, a visible tap, the screen answering. Go close only to read something, and dim the rest.
+5. **Never quite still.** A slow push (about 1.2% a second) under product shots, so a hold does not read as a freeze. This is a drift, not the energy zoom section 3 warns about.
+6. **Approve the shot table before animating.** It is the cheap place to change your mind.
+
+## 8. Directing it: sketch, references, second pass
+
+From source B. Use these when a brief needs more than words.
+
+- **Sketch the scene on paper** when the layout or camera is hard to describe. Photograph it and attach it to the brief. Boxes and arrows are enough.
+- **Say what to take from each reference,** one line each ("the type from this one, the cuts from that one"). A pile of references with no notes gets averaged into a mess.
+- **Depth:** the background moves slower than what is in front of it, under one slow push.
+- **Speed:** start sharp, land softly, and blur slightly on fast moves only.
+- **Talking video:** a word or graphic lands with the spoken word it belongs to. Confirm the timing against the audio, not the transcript alone.
+- **The second-pass note has three parts:** what to keep and not touch, what feels off, and where the weakest moments are, to be redone scene by scene.
+- **An empty-looking cut needs real pictures:** the product, real footage or licensed footage. The source filled its gaps with AI-generated shots; we do not.
+
 ## Sources
 
 - **A.** Florence (@flxrnc), "The Fable 5.2 Motion Playbook: One Prompt, One Film", X article, 10 Nov 2026, https://x.com/flxrnc/article/2120207374250049675. Read in full on 3 Dec 2026. Its costs, plan limits and benchmark numbers are not copied here; they change and we have not checked them. Its sound is synthesized in code, which the studio does not ship.
+- **B.** kaye.creatives, "How to Make Crazy Video Editing With Opus 5.6 (Claude Motion)", YouTube, 27 Dec 2026, https://youtu.be/exDMmwHpd7Q. Captions read in full and sample frames looked at on 29 Dec 2026; the sound was not judged. It promotes a course and an AI video tool, neither of which we have tried.
