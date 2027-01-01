@@ -10,7 +10,7 @@ A plumb line is the weighted string a builder hangs to check that a wall is true
 |---|---|---|
 | `/design` | a screen, page, site, app or brand | `brand-drafter` when the brand is missing, then `design-critic`, then `gate-reviewer` |
 | `/build` | a feature, a fix or a bug | `brand-drafter` when the brand is missing, then `test-writer`, then `gate-reviewer` and the code reviewers for what changed |
-| `/launch` | a post, carousel, ad, email, listing or product film | `brand-drafter` when the brand is missing, then `gate-reviewer` |
+| `/launch` | a post, carousel, ad, email, listing, or a product film made from your product's screens | `brand-drafter` when the brand is missing, then `gate-reviewer` |
 | `/cut` | a reel, short, interview, testimonial, recap, tutorial or cutdown edited from real footage | `brand-drafter` when the brand is missing, then `gate-reviewer` |
 
 You talk to the command. It asks you the questions. Each agent does one job and reports back. An agent does not ask you, and it does not start another agent.
@@ -33,7 +33,7 @@ It works on its own. No other skills, plugins or services are needed. If you hav
 
 ## What it is good at
 
-- **Not inventing things.** Numbers, quotes, names, prices, reviews and references are real or shown as a visible `[PROOF NEEDED: ...]`.
+- **Not inventing things.** Numbers, quotes, names, prices, reviews and references are real or shown as a visible `[PROOF NEEDED: ...]`. No generated people or product screens; a generated background or texture only with your yes, and listed when it is handed over. Words on screen are set in real fonts.
 - **Craft you can check.** Guides for motion and feedback, type and spacing, components and colour, and app shells, each with a yes/no checklist an agent can run, plus a CSS audit that finds stray sizes, colours and timings.
 - **Video edited like an editor would.** Guides for story and the cut, sound, colour, captions and delivery, each ending in a checklist, and two tools that measure the render: specs, freezes, black and flash frames, loudness and true peak, and caption length and reading speed.
 - **Holding to your brand.** Your colours, type, voice and mission win over any skill's taste. A change goes in a conflict table and waits for you.
@@ -94,7 +94,11 @@ Three finished pieces from that same bakery are in `examples/showcase/`. Only fa
 - Build: `examples/showcase/build/` (`node test_bake.js`)
 - Launch: `examples/showcase/launch/post.html`
 
-## Make a product film
+## Make a video
+
+Two commands make video, by one rule: **camera footage in it is a `/cut`; only your product's screens, type and drawn shapes is `/launch film`.** Both share one set of sound rules (-14 LUFS, true peak at or below -2 dBTP, measured on the final file), and neither ever posts.
+
+`/cut` edits footage you already have into a reel, short, interview, testimonial, recap, tutorial or cutdown. It logs the footage, writes a paper edit you can read before anything is cut, then cuts, mixes, grades and captions it, and measures every version with `tools/video-check.py` and `tools/caption-check.py`. It can work inside an editing program such as DaVinci Resolve, in a new project or a copy of your timeline, never over your edit. No editing program is required. The guides are in `playbook/video/`.
 
 `/launch film` turns your product's real screens into a short video with music. It asks you to pick a song and to say yes to the shot table, then captures the screens, builds the film, renders it and measures it. The method, and links to every tool it uses, are in `playbook/film/GUIDE.md`. A practice film you can render yourself is in `examples/film/`.
 
@@ -130,7 +134,7 @@ playbook/
   gates/           the finish line for each role, one checkable line at a time
   CHECKS.md        how to run each check with only this plugin
   design/          interaction, consistency and app-shell guides, each ending in a checklist
-  video/           edit, sound, picture, captions and delivery guides, each ending in a checklist
+  video/           edit, sound, picture, captions, delivery and editing-program guides, each ending in a checklist, and the sound rules every video shares
   PRINCIPLES.md    design principles that can be checked
   film/            how a product film is made: the guide, the picture and sound bars, the critic
   MOTION.md        numbers and checks for anything that moves

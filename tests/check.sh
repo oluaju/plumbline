@@ -102,6 +102,18 @@ if command -v ffmpeg >/dev/null 2>&1 && command -v ffprobe >/dev/null 2>&1; then
   if [ -f "$cap/still.mp4" ]; then
     python3 tools/video-check.py --probe "$cap/still.mp4" >/dev/null || bad "video-check.py --probe fails on a plain clip"
     python3 tools/video-check.py --target vertical "$cap/still.mp4" >/dev/null && bad "video-check.py misses a frozen, wrong-size clip"
+    # a clip made to the vertical spec: moving picture, bt709 tags, stereo 48 kHz at -14 LUFS
+    ffmpeg -hide_banner -loglevel error -y -f lavfi -i "testsrc2=size=1080x1920:rate=30:duration=2" \
+      -f lavfi -i "anoisesrc=color=pink:amplitude=0.3:duration=2,aformat=channel_layouts=stereo" \
+      -vf "setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv" \
+      -c:v libx264 -profile:v high -pix_fmt yuv420p -b:v 14M -minrate 12M -maxrate 16M -bufsize 8M -x264-params nal-hrd=cbr \
+      -color_primaries bt709 -color_trc bt709 -colorspace bt709 -af "loudnorm=I=-14:TP=-3:LRA=7" -ar 48000 \
+      -c:a aac -b:a 320k -shortest "$cap/good.mp4" 2>/dev/null
+    if [ -f "$cap/good.mp4" ]; then
+      python3 tools/video-check.py --target vertical "$cap/good.mp4" >/dev/null || bad "video-check.py flags a clip made to the vertical spec"
+    else
+      warn "ffmpeg could not make the passing test clip"
+    fi
   else
     warn "ffmpeg could not make a test clip; video-check.py not run"
   fi
