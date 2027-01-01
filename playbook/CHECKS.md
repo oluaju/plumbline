@@ -81,4 +81,4 @@ Video needs `ffmpeg`. The freeze, loudness and seam checks are in `MOTION.md` se
 
 ## 6. Build checks
 
-The project's own full local check (types, lint, tests, build), as its `README.md`, `CLAUDE.md` or `package.json` names it. If none is named, ask once; do not invent one. Then the real journey: signed out in a private window, on the real device or the published preview.
+The project's own full local check (types, lint, tests, build), as its `README.md`, `CLAUDE.md` or `package.json` names it. If none is named, ask once; do not invent one. When you run only some test files, build the list first and stop if it is empty: some test runners treat an empty list as "run everything". Then the real journey: signed out in a private window, on the real device or the published preview.

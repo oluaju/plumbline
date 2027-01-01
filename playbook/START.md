@@ -80,7 +80,7 @@ A plain "ok" or "go ahead" to a step is not an approval of the work. If unsure, 
 
 ## 7. Pass the gate, then a fresh reviewer
 1. Go down `gates/<role>.md` line by line. For each line, say what you looked at. Fix what fails. Run the checks in `CHECKS.md` that apply.
-2. Start a reviewer that has not seen the work: the `gate-reviewer` agent from this plugin (or, if agents are not offered, a general subagent told to read `agents/gate-reviewer.md` in this plugin and follow it). Give it the path of the gate file, the paths of the project's brand files, the paths of the finished work, and the brief. Do not give it your own opinion of the work.
+2. Start a reviewer that has not seen the work: the `gate-reviewer` agent from this plugin (or, if agents are not offered, a general subagent told to read `agents/gate-reviewer.md` in this plugin and follow it). Where you can choose its model, pick a different one from the model that did the work. Give it the path of the gate file, the paths of the project's brand files, the paths of the finished work, and the brief. Do not give it your own opinion of the work.
    For design and launch, also give it the references named in the brief's aim and ask the two taste questions in `agents/gate-reviewer.md`. A "looks worse" or a "yes, it gives itself away" is a blocker.
 3. For a build or a website change, also start the specialist reviewers `roles/build.md` names for the kinds of file that changed. They report only.
 4. Fix the blockers, or list each as unverified or declined with a written reason.

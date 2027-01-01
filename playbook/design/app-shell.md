@@ -46,12 +46,20 @@ html { scroll-padding-bottom: calc(var(--bar-h) + var(--inset-bottom) + 16px); }
 **The rule:** density stays calm as content grows. Spreading content thin costs as much as cramming it.
 
 - **Scroll one way.** Up and down only, at 320 px wide, except parts that truly need two directions (a data table), and the page around them still reflows.
-- **One scroll region per screen.** No scrolling box inside a scrolling page, except a sideways strip that clearly shows it continues.
+- **One scroll region per screen.** No scrolling box inside a scrolling page, except a sideways strip or a wide table that clearly shows it continues.
 - **Columns by width class:** one column at compact width, two at medium, up to three or four at expanded. Never squeeze a desktop grid onto a phone.
 - **Set limits and keep them:** the page's two stacking gaps (`consistency.md` section 2), a fixed list row height, a maximum line length.
 - **Related facts stay in one view.** Do not split what people compare across screens or tabs.
 - **Big visuals only when they carry information.** A huge illustration that pushes the first useful thing below the fold costs a scroll on every visit.
-- **Long lists:** group with headings, show counts, and offer search or filter past about 20 items.
+- **Long lists:** group with headings, show counts, and offer search or filter past about 20 items. Design and check any list that can grow at 100 rows.
+
+**Data screens.** For screens people read to compare or check figures: tables, lists of records, dashboards, charts. Skip this on other pages.
+
+- **Facts go in columns.** One fact to a column with a heading, one line to a row, nothing wrapped. Do not join facts with dots or commas.
+- **Too wide for the screen?** The table scrolls sideways in its own box with the first column fixed. Never drop a column without saying so.
+- **Show both directions** of a risk or a change where both matter: what a rise does as well as a fall.
+- **Charts** have axes that can be read, with units, and no blank space left unexplained. A gap in the data says it is a gap.
+- **Controls stay in place** when the data under them changes.
 
 ## 4. Flow states from the same parts
 
@@ -64,7 +72,7 @@ html { scroll-padding-bottom: calc(var(--bar-h) + var(--inset-bottom) + 16px); }
 | Error | something failed | what failed in plain words, whether the person's work is kept, and one way to try again |
 | Success | something finished | a short, still confirmation in place ("Saved"), then back to work |
 
-- **Empty never shows while loading or after an error.** Three different states, three different messages.
+- **Empty never shows while loading or after an error.** Three different states, three different messages. The same holds for a single figure: none, zero, not loaded yet and could not be read each look different. A failed read never shows as zero or as all clear.
 - **Errors sit near where they happened,** keep what the person typed, use no codes, no blame, no "Oops", and never rely on colour alone.
 - **The same parts:** the skeleton uses the real card shapes; the empty state sits in the same card; the error uses the page's one notice style.
 - **Walk the journey.** For each flow in the brief (sign up, first use, the main task), list every screen and its four states in a table, and draw or build each one. A state with no screen is a gap the gate fails.
