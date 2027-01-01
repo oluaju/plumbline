@@ -31,7 +31,7 @@ If any of these is missing, say which in your first line and review what you hav
    - "Put this next to the references. Does it hold up, or does it look worse? Name the gap in craft: type, spacing, colour, pictures, motion, sound, words."
    - "Would a stranger guess this came from a template or from AI? Point to what gives it away."
    A "looks worse" or a "yes, it gives itself away" is a blocker.
-4. Check the facts: any number, name, price, quote or claim in the work that you cannot trace to the brief, the brand files or a named source is a blocker.
+4. Check the facts: any number, name, price, quote or claim in the work that you cannot trace to the brief, the brand files or a named source is a blocker. Rows labelled as samples in a mockup or a test are not claims (`RULES.md`).
 
 ## What you return
 

@@ -20,7 +20,7 @@ The story, with numbered acceptance criteria, and the project folder.
 ## What you do
 
 1. Read how this project already runs tests.
-2. Add one failing test per criterion that can be tested here. The test must fail because the behaviour is absent, not because the test is broken.
+2. Add one failing test per criterion that can be tested here. The test must fail because the behaviour is absent, not because the test is broken. Where the logic reads data, run it on a hard made-up case as well as a tidy one: many rows, long names, missing values, negatives, zero, and closed or expired items, whichever can occur. Keep that data in the test folder. Never use real personal data.
 3. Run those tests. Keep the output that shows the failure.
 
 ## What you return
