@@ -12,7 +12,7 @@
 - [ ] No dead air: a frame-by-frame watch found no run-up, repeat or unplanned pause. Every held moment is in the paper edit. [video/edit.md 5]
 - [ ] Freezes and black: `tools/video-check.py` lists every freeze over 0.5 s and every black frame, and each one is a hold the paper edit planned. Fails on any other.
 - [ ] Cuts: no flash frame (a clip shorter than 3 frames that is not planned), no jump cut that is not a stated choice, and no cut mid-word. [video/edit.md 2]
-- [ ] Sound: loudness and true peak on each final file meet its target in `video/delivery.md` section 1 (online default -14 LUFS integrated, true peak at or below -2 dBTP), unless the owner gave a written delivery spec, named in the paper edit. Fails on a number measured before the final encode.
+- [ ] Sound: loudness and true peak on each final file meet `video/sound.md` section 4 (-14 LUFS integrated within 1 LU, true peak at or below -2 dBTP), or the owner's written spec named in the paper edit. Fails on a number measured before the final encode, or a sound made in code left in.
 - [ ] Sound: dialogue is clear over the music on phone speakers; every cut and edit point has no click (fades of at least 2 frames); gaps are filled with room tone. [video/sound.md checklist]
 - [ ] Sound: it was listened to all the way through, once on headphones and once on a phone speaker. Fails if it was only measured.
 - [ ] Picture: shots that sit together match in exposure, white balance and skin. Log footage was converted to Rec.709 before any look. No clipped highlights or crushed blacks that were not in the source. [video/picture.md checklist]
@@ -27,5 +27,5 @@
 - [ ] It serves the project's mission. Fails if the film could be posted by any brand unchanged.
 - [ ] Nothing was posted, uploaded, sent or spent. The owner has the files, the caption files, the cover frame, and where each goes.
 - [ ] The paper edit names its aim from the project's references, and what this film takes from each. One reference is enough when that is all there is. If there are none, the report says so and no reference is invented. A reviewer who has not seen the work put the contact sheet beside the named references and found it holds up and does not look like a template or AI. Fails if the project has references and the aim is empty, if a reference was invented, or if the reviewer found it looks worse and that was neither fixed nor declined with a written reason.
-- [ ] A fresh critic scored it. Fails if a blocker is neither fixed nor declined with a written reason.
+- [ ] A fresh critic scored it with `film/critic.md`, using its lines for a cut. Fails if a line under 4 is neither fixed nor declined with a written reason.
 - [ ] A reviewer that has not seen the work checked it against this gate; its blockers are fixed or listed as unverified.

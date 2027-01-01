@@ -26,6 +26,12 @@ These hold for `/design`, `/build`, `/launch` and `/cut` in every project. One p
 - **A correction from the owner is written down at once** in the right feedback log, before carrying on (`START.md` step 6).
 - **A skill is a helper, not the boss.** Where a skill's rule fights the project's brand or this page, the brand and this page win, and the waiver is noted.
 
+## Which command takes a video
+- **Camera footage in it** (people, places, events, or the product filmed on a camera): `/cut`. It runs by `roles/cut.md` and `gates/cut.md`.
+- **Only the product's real screens, type and drawn shapes:** `/launch film`. It runs by `film/GUIDE.md` and `gates/launch.md`.
+- If the owner typed the other command, say which one this is and run that one's guide and gate. One video, one gate.
+- Screens shown inside a cut are captured with `tools/film/capture.mjs` and placed as shots. The sound rules for both are in `video/sound.md` section 4.
+
 ## Order of authority
 1. The project's own rules (`CLAUDE.md`, `AGENTS.md`), its `studio/` brand files and `studio/FEEDBACK.md`.
 2. A project's own team guide, where it has one. It runs the job there.

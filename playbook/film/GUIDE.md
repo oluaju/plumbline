@@ -4,7 +4,7 @@ How `/launch film` makes a short film of a real product: a launch film, a releas
 
 A product film is one idea, said with very few words, with the real product close up and every change landing on the music. Read `MOTION.md` sections 4, 5, 7 and 8, then `film/craft.md` and `film/sound.md`, before the treatment.
 
-Not for: footage of people or events, which needs a video editor. Say so and stop.
+Not for: camera footage of people, places, events or the product. That is a cut: say so and run it by `roles/cut.md` (`RULES.md`, "Which command takes a video").
 
 ## What it is made with
 

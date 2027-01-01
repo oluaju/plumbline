@@ -13,7 +13,7 @@ A skill counts as installed only if it shows in the session's skill listing (loo
 3. **Directions.** A new product or a new brand gets three directions and the owner picks. Work that already has a direction gets none unless the owner asks. This overrides any skill that always explores.
 4. **The project's brand beats a skill's taste.** Where a skill's rule on type, colour, layout or motion fights the brand files, the brand wins and the waiver is written in the report.
 5. **Real pictures, real sound.** No placeholder images in finished work. No AI-generated people or scenes shown as real. Generated pictures may sit in a direction the owner is choosing between only if labelled as stand-ins; they never reach built work or anything that goes out. A synthesized sound track is a draft, replaced with recorded or licensed sound before delivery.
-6. **Finished video is mastered to -14 LUFS** with true peak at or below -2 dBTP, whatever a rendering skill targets.
+6. **Finished video is mastered to the levels in `video/sound.md` section 4** (-14 LUFS, true peak at or below -2 dBTP, unless the owner gave a written spec), whatever a rendering or sound skill targets. Some default to a higher peak; set it.
 7. **The gate is the playbook's.** A skill's own "done" check is welcome and is not the finish line. `gates/<role>.md` is.
 8. **Nothing goes out.** No skill may post, send, schedule, spend, merge, push main or deploy. Where a skill offers to, decline and hand the step to the owner. The one exception is in `RULES.md`: a paid generation tool, after the owner's yes for that job and the number of calls.
 

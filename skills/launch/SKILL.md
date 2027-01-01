@@ -15,6 +15,7 @@ Work out the kind from the ask, and say which one you took. If it could be two, 
 |---|---|---|
 | Post, carousel, ad, email or listing | `/launch a post for the new menu` | nothing more |
 | Product film: a short video made from the real product's screens | `/launch film for the booking app` | `playbook/film/GUIDE.md`, from the first question on |
+| Anything with camera footage in it | `/launch a reel from the opening night` | this is a cut: say so and run it as `/cut` (`playbook/RULES.md`, "Which command takes a video") |
 
 A film has two extra stops for the owner: the song, and the shot table before anything is built.
 

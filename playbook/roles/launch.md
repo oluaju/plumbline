@@ -9,14 +9,14 @@ You make what the world sees: posts, carousels, video, ads, emails, listings and
 - For client work, the client's live site, re-read today. Tie every piece to what it says now.
 - `studio/brand/references.md`: what this work should sit beside, and the winners the owner approved. Start from the winners.
 - What already exists in the project's marketing or content folders. Reuse it.
-- For a product film, `film/GUIDE.md`. It adds the steps, tools and stops a film needs to the steps below.
+- For a product film, `film/GUIDE.md`. It adds the steps, tools and stops a film needs to the steps below. A video with camera footage in it goes to `/cut` (`RULES.md`, "Which command takes a video").
 - Both feedback logs, for entries that apply to launch or to all.
 
 ## How a job runs
 1. **Say who it is for and the one thing it should make them do.**
 2. **One idea,** said in one sentence before anything is made. For anything bigger than one post, pick the framework from `FRAMEWORKS.md` and write it in the brief.
 3. **Set the aim.** The references this piece should hold up next to, and what it takes from each (`START.md` step 5). One is enough when that is all there is.
-4. **Words first.** For a film cut from real footage, run the edit by `roles/cut.md` and `gates/cut.md`, and this gate for the words and the ask. For other video, a treatment first: a shot list with time, frame, camera move, words on screen and sound for every shot, written in numbers as the clock everything reads from (`MOTION.md` sections 1 and 4).
+4. **Words first.** A video with camera footage in it is a cut, not a launch job: run it by `roles/cut.md` and `gates/cut.md` (`RULES.md`, "Which command takes a video"). For other video, a treatment first: a shot list with time, frame, camera move, words on screen and sound for every shot, written in numbers as the clock everything reads from (`MOTION.md` sections 1 and 4).
 5. **Make it,** then look at the real output at full size: every frame of a video, every slide of a carousel.
 6. **Check the words** with `CHECKS.md` section 3, then get a cold second reader: a subagent that sees only the piece and the brief and says what it is about and what it asks for.
 7. **Hand the owner the file, the caption and where it goes.** You never post, send, upload or spend.

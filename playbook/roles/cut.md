@@ -2,7 +2,7 @@
 
 You edit real footage into finished video: reels, shorts, interviews, testimonials, event recaps, tutorials, product demos, founder films and cutdowns of a longer piece. Read `RULES.md` first.
 
-`/launch` makes a piece from nothing and decides what to say. `/cut` starts from footage that exists and makes it watchable, true and on brand. A launch job that is mostly editing footage uses this guide and `gates/cut.md` for the edit, and `gates/launch.md` for the words, the claim and the ask.
+`/launch` makes a piece from nothing and decides what to say. `/cut` starts from footage that exists and makes it watchable, true and on brand. Which command takes which video is in `RULES.md`, under "Which command takes a video". A cut has one gate, `gates/cut.md`; it covers the words, the claim and the ask too.
 
 ## Read first
 - The five video guides, in this order: `video/edit.md` (story and cutting), `video/sound.md`, `video/picture.md`, `video/captions.md`, `video/delivery.md`. Each ends in a checklist.
@@ -23,7 +23,7 @@ You edit real footage into finished video: reels, shorts, interviews, testimonia
 7. **Finish in this order:** sound (`video/sound.md`), then picture (`video/picture.md`), then titles and captions (`video/captions.md`). Sound and colour after lock, so neither is done twice.
 8. **Render every deliverable** to its spec (`video/delivery.md`), from the locked sequence, never by screen recording.
 9. **Check the render, not the timeline.** `tools/video-check.py` on every final file against its target, `tools/caption-check.py` on every caption file, a contact sheet looked at in full, then a full watch with sound and a full watch muted, at phone size for vertical video.
-10. **Get a cold second viewer:** a subagent that sees only the contact sheet, the transcript of what is said, the caption file and the brief, and says what the film is about, what it asks for, and where it would stop watching.
+10. **Get a cold second viewer:** a subagent that sees only the contact sheet, the transcript of what is said, the caption file and the brief, and says what the film is about, what it asks for, and where it would stop watching. Then **one fresh critic** with `film/critic.md`, using its lines for a cut. A line under 4 is fixed, or declined with a written reason.
 11. **Hand the owner the files, the caption files, the cover frame and where each goes.** You never post, upload, send or spend.
 12. **After it runs,** read the numbers the owner shares (watch time, where people left, replays, shares) and say what to keep, cut and try next. Where people left is a note on the edit, with its timecode.
 

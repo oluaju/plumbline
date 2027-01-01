@@ -1,6 +1,6 @@
 # Sound: dialogue, music, effects and the mix
 
-People forgive a soft picture; they leave over bad sound. Read it at `roles/cut.md` step 7, after picture lock, and run its checklist (section 5) before rendering. The playbook's sound rules still win: only sound that is ours or licensed, listened to and not only measured, and it must work muted.
+People forgive a soft picture; they leave over bad sound. Read it at `roles/cut.md` step 7, after picture lock, and run its checklist (section 5) before rendering. The rules every film shares (levels, sources, the ending, listening, muted) are in section 4.
 
 ## 1. Tracks, kept apart
 
@@ -27,17 +27,24 @@ A version for another language or a caption-only version then needs only the dia
 
 - **The music serves the voice.** Under speech, the bed sits roughly 18 to 25 dB below the dialogue as a starting point; set it by ear on a phone speaker, where music masks speech most. Duck it under speech and let it rise in the gaps, with ramps of about 0.3 to 0.5 s so the pumping is not heard.
 - **Cut music on its phrases.** An edit in a track lands on a downbeat, ideally at a phrase start, with the cut hidden under a hit or a change. Time the film's biggest picture moments to the music's changes.
-- **End on the music's end,** not on a fade in the middle of a bar, unless the brief asks for a fade.
+- **End on purpose:** section 4.
 - **Sound on the cuts that should be felt:** an effect on the moment, landing on its picture or one frame after (`MOTION.md` section 4), never before.
-- **Every track and effect is ours or licensed,** with its source, its licence and the date it was licensed written in the paper edit. A library's "free" track still has terms; read them. A synthesized draft is replaced before delivery (`OPTIONAL-SKILLS.md` rule 5).
+- **Sources:** section 4.
 
-## 4. The master
+## 4. Levels, sources and the ending, for every film
 
-- **Measure on the final encoded file.** Encoding to AAC raises the true peak, so a mix that was fine in the timeline can fail after export.
-- **Online target:** -14 LUFS integrated, true peak at or below -2 dBTP (the playbook default, `OPTIONAL-SKILLS.md` rule 6). Platforms turn loud files down, so mixing louder only costs dynamics. Mostly-speech films may sit near -16 LUFS if they sound right; say so in the report.
-- **A written delivery spec from the owner wins** (a broadcaster's R128 at -23 LUFS, a cinema, an event screen), named in the paper edit. Never guess a spec.
+This section is the one statement of these rules for every video in the playbook: a cut (`/cut`) and a product film (`/launch film`). Other pages point here. `tools/video-check.py` and `tools/film/gate.py` check the same numbers.
+
+- **Online target:** -14 LUFS integrated, within 1 LU, and true peak at or below -2 dBTP. Platforms turn loud files down, so mixing louder only costs dynamics.
+- **Measure on the final encoded file.** Encoding to AAC raises the true peak, so a mix that was fine in the timeline can fail after export. A number measured before the final encode does not count.
+- **A written spec from the owner wins** (a broadcaster's EBU R 128 at -23 LUFS and -1 dBTP, a cinema, an event screen), named in the brief or paper edit and passed to the checker (`--lufs`, `--tp`, or `--target broadcast`). A quieter mix for a film that is mostly speech is a spec change too: ask, write it down, then pass it. Never guess a spec.
 - **Short-term loudness stays steady:** no spot more than about 6 LU louder than the dialogue for no reason (an ad that shouts at its end is a fault).
 - **Stereo unless the spec says otherwise,** 48 kHz. Check it in mono once: nothing should vanish.
+- **Sources:** every track, effect and stock sound is ours or licensed. Its source, licence and the date it was licensed are written down (the paper edit for a cut, `SOUND.md` for a product film). The licence covers every platform the film goes to, and paid ads if it will run as one. A library's "free" track still has terms; read them. Nothing from another company's films.
+- **Sound made in code is a draft,** replaced with recorded or licensed sound before delivery.
+- **The ending is chosen:** the music's own end, or a fade that lets it ring. Never a hard stop in the middle of a bar.
+- **Listened to, not only measured.** An agent cannot hear. A person listens to the whole film once on headphones and once on a phone speaker, and a listening tool is used where one is installed (`OPTIONAL-SKILLS.md`).
+- **It works muted:** the idea and the ask come across with the sound off.
 
 ## 5. Sound checklist
 
