@@ -43,7 +43,7 @@ def run(cmd):
 
 
 def probe(path):
-    r = run(["ffprobe", "-v", "error", "-print_format", "json", "-show_format", "-show_streams", path])
+    r = run(["ffprobe", "-v", "error", "-print_format", "json", "-show_format", "-show_streams", "-i", path])
     if r.returncode != 0:
         return None
     return json.loads(r.stdout)
@@ -164,6 +164,7 @@ def check(path, target, holds, lufs_t, tp_t, sheet_out):
             say("PASS" if str(a.get("sample_rate")) == "48000" else "FLAG", f"audio {a.get('sample_rate')} Hz, want 48000")
             if target != "broadcast":
                 say("PASS" if a.get("codec_name") == "aac" else "FLAG", f"audio codec {a.get('codec_name')}, want aac")
+                say("PASS" if a.get("channels") == 2 else "FLAG", f"audio {a.get('channels')} channels, want 2 (stereo)")
 
     freezes, blacks, cuts, lufs, tp = measure(path, dur)
     for s, e in freezes:

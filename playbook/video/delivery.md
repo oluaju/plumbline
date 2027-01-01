@@ -37,7 +37,7 @@ ffmpeg -i <in> -vf "setparams=color_primaries=bt709:color_trc=bt709:colorspace=b
   -color_primaries bt709 -color_trc bt709 -colorspace bt709 -r 30 \
   -c:a aac -b:a 320k -ar 48000 -movflags +faststart bakery_saturday-bake_vertical_30s_v1.mp4
 ```
-The `setparams` filter is what makes the colour tags stick; the output flags alone can leave them unset. A very still picture can come out under the bitrate even so; that flag may be kept with a written reason once the picture has been looked at.
+The `setparams` filter is what makes the colour tags stick; the output flags alone can leave them unset. It only labels the picture, it does not convert it. Use it only when the edit's export is already Rec.709 in limited range. Footage that is full range, log or another colour space is converted first, in the editor or with a conversion filter (for full range to limited, `scale=in_range=pc:out_range=tv` before `setparams`), then labelled. A very still picture can come out under the bitrate even so; that flag may be kept with a written reason once the picture has been looked at.
 Loudness is set in the mix, not by an export filter, then measured on this file.
 
 ## 3. Hand-off

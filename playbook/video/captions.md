@@ -13,7 +13,7 @@ Most short video is watched muted, and some viewers cannot hear it at all. Capti
 - **Word for word** from the final audio. Clean verbatim: drop "um" and false starts, never change meaning, grammar or a person's words.
 - **Made last,** from the locked and mixed film. A caption file from an earlier cut drifts.
 - **At most 2 lines and 42 characters a line.** One line when it fits.
-- **Reading speed at most 17 characters a second** for adults (13 for children's content). If a line is faster, it stays on longer, or the edit gives it more time. Never paraphrase a quote to fit.
+- **Reading speed at most 17 characters a second** by default. That is stricter than Netflix's English guide (up to 20 for adult programmes, 17 for children's), because short video is read on a phone while the picture moves. Use `--cps 20` only when the owner's spec says so. If a line is faster, it stays on longer, or the edit gives it more time. Never paraphrase a quote to fit.
 - **Each caption stays at least 0.83 s** (five sixths of a second) and no more than about 7 s. Captions either touch or leave a gap of at least 2 frames, so a change is seen.
 - **Break lines at natural phrases:** not between an article and its noun, a first and last name, or a verb and its "not".
 - **Speakers are named** where it is not clear from the picture who is talking (`ANA:` or a dash for a new speaker), and **meaningful sounds are described** in brackets: `[door slams]`, `[music stops]`, `[laughs]`. Music is named by its title when that matters.
@@ -33,7 +33,7 @@ Most short video is watched muted, and some viewers cannot hear it at all. Capti
 - **Titles, labels and lower thirds** follow `video/picture.md` section 3 and stay up for 0.3 s per word plus 0.5 s.
 - **Every on-screen word** goes through `tools/scan.py` with the captions: no hype, no fake urgency, no em dash.
 - **Quoted text is exact,** with its source named (`roles/launch.md`).
-- **Audio description:** where the film's meaning is in the picture alone (on-screen text with no voice, a silent demo), say what is shown in the voiceover, or write a short text version for the owner to post with it. This is what WCAG 2.2 1.2.5 asks of a website that hosts the film.
+- **Audio description:** where the film's meaning is in the picture alone (on-screen text with no voice, a silent demo), say what is shown in the voiceover, or write a short text version for the owner to post with it. On a website that hosts the film, WCAG 2.2 asks for audio description at level AA (1.2.5); a text version alone meets level A (1.2.3).
 
 ## 5. Captions checklist
 
@@ -50,7 +50,8 @@ Most short video is watched muted, and some viewers cannot hear it at all. Capti
 ## Sources
 
 Read on 9 Dec 2026 and summarised here in our own words.
-- Netflix Timed Text Style Guide, general requirements and language guides (line length, two lines, reading speed, minimum duration): https://backlothelp.netflix.com/hc/en-us/articles/215758617
+- Netflix Timed Text Style Guide, general requirements (two lines at most, 5/6 of a second to 7 seconds on screen): https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617
+- Netflix English (USA) Timed Text Style Guide (42 characters a line; up to 20 characters a second for adult programmes, 17 for children's), re-read 1 Jan 2027: https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977
 - W3C, Understanding WCAG 2.2, 1.2.2 Captions (Prerecorded) and 1.2.5 Audio Description: https://www.w3.org/WAI/WCAG22/Understanding/
 - DCMP Captioning Key, caption quality for speakers and sounds: https://dcmp.org/learn/captioningkey
 - The burned-in size and words-per-screen numbers are starting points from short-form practice, not a standard.

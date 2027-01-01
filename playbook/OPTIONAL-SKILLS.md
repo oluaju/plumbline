@@ -66,7 +66,6 @@ A copywriting skill's "learn from my chats" or anything that reads other session
 |---|---|---|
 | Transcribing footage for the paper edit | a transcription skill or tool that runs on this machine | `whisper`, `transcribe` |
 | Making the cut in code from a paper edit | a video framework's own skill | `remotion-best-practices` |
-| Cutting real archive footage into a new film | a film-from-footage skill | `lemo-opuscar` |
 | Sound on a finished cut | a sound design skill using recorded sound | `real-sfx`, `real-sound` |
 | Judging audio you cannot hear | a listening tool | `earshot` |
 | Free licensed music and effects | an open audio search skill | `openverse-audio` |

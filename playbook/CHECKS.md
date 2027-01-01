@@ -88,7 +88,7 @@ python3 <plugin>/tools/video-check.py --target vertical --holds 0-1.5,12-14 --sh
 ```bash
 python3 <plugin>/tools/caption-check.py --fps 30 film_vertical_v1.srt
 ```
-It flags captions with more than 2 lines, a line over 42 characters, a reading speed over 17 characters a second, under 0.83 s or over 7 s on screen, overlaps, gaps under 2 frames, and em dashes. It cannot hear: read along with the audio once to check the words match.
+It flags captions with more than 2 lines, a line over 42 characters, a reading speed over 17 characters a second (the default; see `video/captions.md` section 2), under 0.83 s or over 7 s on screen, overlaps, gaps under 2 frames, and em dashes. It cannot hear: read along with the audio once to check the words match.
 
 The seam and seek checks for drawn or looping motion are in `MOTION.md` section 5. Each flag is fixed or kept with a written reason. Then watch it all, with sound and muted. For a product film, also run `tools/film/gate.py` as `film/GUIDE.md` step 8 shows. It needs NumPy.
 
