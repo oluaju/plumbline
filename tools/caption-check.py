@@ -17,7 +17,7 @@ import sys
 TIME = re.compile(r"(?:(\d+):)?(\d{1,2}):(\d{2})[,.](\d{3})")
 ARROW = re.compile(r"^\s*(\S+)\s+-->\s+(\S+)")
 TAGS = re.compile(r"<[^>]+>|\{\\[^}]*\}")
-EM_DASH = "—"
+EM_DASH = "\u2014"
 
 
 def secs(stamp):

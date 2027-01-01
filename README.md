@@ -152,7 +152,7 @@ tests/check.sh     checks the plugin's own shape
 - Claude Code with plugin support.
 - Python 3 for the tools in `tools/` (standard library only).
 - For screenshots: a browser tool in your session, or Chrome, Chromium or Edge for `tools/shoot.sh`. Without either, the screenshot lines are marked unverified and you are asked for screenshots.
-- For video checks and `/cut`: `ffmpeg` and `ffprobe`. Without them, those lines are marked unverified.
+- For video checks and `/cut`: `ffmpeg` and `ffprobe`. Without them, those lines are marked unverified. A transcription tool that runs on your machine is optional; without one, `/cut` asks you for a transcript. Product screens shown inside a cut need the product film tools below.
 - For product films: Node 18 or later, Playwright, NumPy, `ffmpeg` and Chrome or Chromium. Tesseract is optional.
 
 ## Words it uses

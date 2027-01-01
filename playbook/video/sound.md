@@ -33,11 +33,11 @@ A version for another language or a caption-only version then needs only the dia
 
 ## 4. Levels, sources and the ending, for every film
 
-This section is the one statement of these rules for every video in the playbook: a cut (`/cut`) and a product film (`/launch film`). Other pages point here. `tools/video-check.py` and `tools/film/gate.py` check the same numbers.
+This section is the one statement of these rules for every video in the playbook: a cut (`/cut`) and a product film (`/launch film`). Other pages point here. `tools/video-check.py` and `tools/film/gate.py` check the same online numbers.
 
 - **Online target:** -14 LUFS integrated, within 1 LU, and true peak at or below -2 dBTP. Platforms turn loud files down, so mixing louder only costs dynamics.
 - **Measure on the final encoded file.** Encoding to AAC raises the true peak, so a mix that was fine in the timeline can fail after export. A number measured before the final encode does not count.
-- **A written spec from the owner wins** (a broadcaster's EBU R 128 at -23 LUFS and -1 dBTP, a cinema, an event screen), named in the brief or paper edit and passed to the checker (`--lufs`, `--tp`, or `--target broadcast`). A quieter mix for a film that is mostly speech is a spec change too: ask, write it down, then pass it. Never guess a spec.
+- **A written spec from the owner wins** (a broadcaster's EBU R 128 at -23 LUFS and -1 dBTP, a cinema, an event screen), named in the brief or paper edit and passed to the checker (`--lufs`, `--tp`, or `--target broadcast` for `tools/video-check.py`). `tools/film/gate.py` checks only the online target: for a product film made to another spec, set it in `SOUND.md` for `master.py`, measure with `video-check.py --lufs --tp`, and list the gate's loudness line as declined with the spec named. A quieter mix for a film that is mostly speech is a spec change too: ask, write it down, then pass it. Never guess a spec.
 - **Short-term loudness stays steady:** no spot more than about 6 LU louder than the dialogue for no reason (an ad that shouts at its end is a fault).
 - **Stereo unless the spec says otherwise,** 48 kHz. Check it in mono once: nothing should vanish.
 - **Sources:** every track, effect and stock sound is ours or licensed. Its source, licence and the date it was licensed are written down (the paper edit for a cut, `SOUND.md` for a product film). The licence covers every platform the film goes to, and paid ads if it will run as one. A library's "free" track still has terms; read them. Nothing from another company's films.

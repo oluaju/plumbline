@@ -25,7 +25,7 @@
 - [ ] Every word on screen stays up long enough to read: 0.3 s per word plus 0.5 s. Fails on any shorter.
 - [ ] Captions: every version with speech has captions, checked with `tools/caption-check.py` (at most 2 lines, 42 characters a line, 17 characters a second, at least 0.83 s each, no overlaps), matching the final audio, with speakers named where it is not clear and meaningful sounds described. Fails on a caption file made from a cut that later changed.
 - [ ] It works muted: the idea and the ask come across with the sound off.
-- [ ] Every deliverable named in the paper edit exists, and `tools/video-check.py --target` passes on each: size, frame rate, codec, colour tags, audio, length. Each vertical version was reframed shot by shot, not centre-cropped.
+- [ ] Every deliverable named in the paper edit exists, and `tools/video-check.py --target` passes on each: size, frame rate, codec, colour tags and audio. Each file's length, from the tool's first line, matches the paper edit. Each vertical version was reframed shot by shot, not centre-cropped.
 - [ ] The motion checks in `MOTION.md` section 5 were run on anything drawn or animated, with numbers.
 - [ ] A contact sheet of each final file was made and looked at in full, and the whole film was watched at full size, with sound and muted.
 - [ ] It sounds like the project's voice file in every title, caption and on-screen word. The words passed `tools/scan.py`. Fails on hype words, fake urgency or an em dash.

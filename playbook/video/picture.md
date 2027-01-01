@@ -24,7 +24,7 @@ Two jobs, in this order, on separate layers or nodes:
 - **The subject fills the frame on a phone.** In 9:16, a face is at least a third of the frame width in a talking shot.
 - **Safe areas** for each platform are in `video/delivery.md` section 1. Faces, words and logos stay inside them in every frame.
 - **Stabilise** only shots that need it, and check the edges for warping. A little real handheld is fine; it is footage, not a fault.
-- **Upscaling, denoising and sharpening** are clean-up and allowed; a tool that adds detail that was not there (a generated face, a generated background) is not.
+- **Upscaling, denoising and sharpening** are clean-up and allowed; a tool that adds detail that was not there (a generated face, or a generated background passed off as the real place) is not. A generated background that makes no claim follows `RULES.md`, "Generated pictures and words on screen".
 - **Speed changes** stay true: slow motion only from footage shot at a high frame rate (60 fps or more for half speed at 30). No frame-blended fake slow motion on faces.
 
 ## 3. Graphics on footage

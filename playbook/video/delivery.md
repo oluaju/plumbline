@@ -23,7 +23,7 @@ The vertical safe area is the strictest one shared by the three big platforms, s
 For files that will be uploaded and re-encoded by a platform:
 
 - **Container and codec:** MP4, H.264, High profile, progressive (no interlacing), 4:2:0, 8-bit.
-- **Bitrate:** variable. At least 8 Mbps for 1080p at 24 to 30 fps, 12 Mbps at 50 to 60 fps, 35 to 45 Mbps for 2160p. Vertical 1080x1920 is treated as 1080p. More is fine; the platform re-encodes anyway, so give it a clean master.
+- **Bitrate:** variable. At least 8 Mbps for 1080p at 24 to 30 fps, 12 Mbps at 50 to 60 fps, 35 to 45 Mbps for 2160p at 24 to 30 fps and 53 to 68 Mbps at 50 to 60 fps. Vertical 1080x1920 is treated as 1080p. More is fine; the platform re-encodes anyway, so give it a clean master.
 - **Frame rate:** the rate it was shot and edited at. Never convert 24 to 30 at export.
 - **Colour:** SDR Rec.709, with the colour tags written (`bt709` primaries, transfer and matrix) so players do not guess. Full-range footage is converted to limited (TV) range.
 - **Audio:** AAC-LC, 48 kHz, stereo, 320 kbps or more (or 384 kbps, the YouTube figure). Mastered to the target in section 1, measured after this encode.

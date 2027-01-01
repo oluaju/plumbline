@@ -31,7 +31,7 @@ ebur128=framelog=verbose -f null - 2>&1 | grep M:`, or a picture of it). It writ
 1. **Song.** One unbroken stretch, chosen by the owner, whose lift lands on the reveal.
 2. **Cuts and taps.** Every cut and tap lands on a beat of the song, or has its own recorded sound heard over it.
 3. **The reveal.** A breath before it, the song back at full strength on it, one of the three loudest moments.
-4. **Levels.** −14 LUFS, true peak at or below −2 dBTP, nothing harsh or shouty, and an ending that fades.
+4. **Levels.** −14 LUFS, true peak at or below −2 dBTP, nothing harsh or shouty, and an ending that rings out (the music's own end, or a fade), never a hard stop.
 5. **Sources.** Every sound recorded by us or licensed, written down. A sound made in code is a draft and scores 1.
 
 The film isn't finished while any line scores under 4.
