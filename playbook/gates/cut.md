@@ -6,6 +6,8 @@
 - [ ] A footage log and a paper edit exist in `studio/briefs/`, from `templates/PAPER-EDIT.md`, with the one idea, the aim, the beats and every deliverable named.
 - [ ] Every quote on screen or in a caption matches the transcript word for word. No cut changes what a speaker meant, joins two answers into a claim they did not make, or puts footage in a place, day or event it is not from.
 - [ ] No AI-made people, voices or scenes. Clean-up tools are named in the report; nothing generated is shown as real.
+- [ ] Generated pictures: none, or only what `RULES.md` "Generated pictures and words on screen" allows, with the owner's yes for this job written in the brief (and for paid calls, the number and cost); each one was looked at full size and is listed in the report with its tool, file and where it is used. Fails on a generated person, face, product, product screen, logo or scene shown as real.
+- [ ] Every word on screen is set from a real, licensed font file. Fails on letters drawn by an image or video model.
 - [ ] A real person's face, name or words has their yes. Every music track, sound and stock clip is ours or licensed, with its source and licence written in the paper edit.
 - [ ] The film opens on its best moment: the first two seconds show the result, the problem or the strongest true line. Fails on a logo, a title card or a greeting first.
 - [ ] It is about one idea and asks for at most one thing. A viewer who has not seen it can say both after one watch (the cold second viewer's answer is quoted in the report).

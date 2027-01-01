@@ -30,6 +30,7 @@ Two jobs, in this order, on separate layers or nodes:
 ## 3. Graphics on footage
 
 - **Type and colour come from `studio/brand/look.md`.** Its fonts, its colours, its single accent. If the look file has an `## On screen` section (title size, lower third, caption style, end card, logo sting), follow it; if it has none, propose one to the owner and do not invent it into the file.
+- **Type is set from real, licensed font files,** never letters drawn by an image or video model. A generated background or texture is used only as `RULES.md` "Generated pictures and words on screen" allows.
 - **One graphic system per film:** one lower-third design, one title style, one position. A second style is a template smell.
 - **Lower thirds** name a person or place the first time they appear: name, then role, in two lines at most, up for at least the reading time (0.3 s per word plus 0.5 s).
 - **Contrast is measured** with `tools/contrast.py` against the lightest part of the frame behind the text. When the frame fights the text, add a plain band or a soft shade in a brand colour; do not add a glow.

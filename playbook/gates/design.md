@@ -5,6 +5,8 @@
 - [ ] Shot at 375x667, 390x844 and 1440 px. Fails if anything is clipped, overlapping or cut off at any size.
 - [ ] Looked at by eye as well as scanned. Fails if only the scan was run.
 - [ ] Every word and picture is real. Fails on placeholder text, a made-up number, name or quote.
+- [ ] Generated pictures in built work: none, or only what `RULES.md` "Generated pictures and words on screen" allows, with the owner's yes for this job written in the brief (and for paid calls, the number and cost); each one was looked at full size and is listed in the report with its tool, file and where it is used. Fails on a generated person, face, product, product screen, logo or scene shown as real.
+- [ ] Every word on screen or on the page is set from a real, licensed font file. Fails on letters drawn by an image or video model.
 - [ ] Text contrast is measured. Fails if any text is under the WCAG 2.1 AA ratios (4.5:1, or 3:1 for large text) or was judged by eye.
 - [ ] Tap targets are 44 px or more. Fails if any is smaller.
 - [ ] The work can be tied to the project's mission in one sentence. Fails if nobody can say how it serves it.

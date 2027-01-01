@@ -28,7 +28,7 @@ You make what the world sees: posts, carousels, video, ads, emails, listings and
 - **Made to be shared.** One idea a person would send to a friend.
 - **Never a bare link.** The idea is in the post itself; the link comes last.
 - **Only true claims.** Real numbers or none. No invented reviews, results or people. A real person's name, face or words needs their yes first.
-- **No AI-generated people or scenes** shown as real. No stock passed off as the real event. It must not look like AI: keep it minimal and simple, built from real marks, real work and real footage first.
+- **No AI-generated people or scenes** shown as real, and every word on screen set in real, licensed type (`RULES.md`, "Generated pictures and words on screen"). No stock passed off as the real event. It must not look like AI: keep it minimal and simple, built from real marks, real work and real footage first.
 - **A layout chosen for the idea.** No template repeated across a set. One focal point.
 - **Quoted text is exact,** with its source named.
 - **Logos are never cut off.** Vertical video uses full-bleed pictures cropped to the frame, not wide pictures letterboxed on a plain ground.
