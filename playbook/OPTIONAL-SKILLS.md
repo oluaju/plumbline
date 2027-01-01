@@ -65,6 +65,7 @@ A copywriting skill's "learn from my chats" or anything that reads other session
 | Step | Kind of skill that helps | Examples of names to look for |
 |---|---|---|
 | Transcribing footage for the paper edit | a transcription skill or tool that runs on this machine | `whisper`, `transcribe` |
+| Driving an editing program, by the rules in `video/editor.md` | a connection tool or skill for that program | a DaVinci Resolve MCP server, or one for your own editor |
 | Making the cut in code from a paper edit | a video framework's own skill | `remotion-best-practices` |
 | Sound on a finished cut | a sound design skill using recorded sound | `real-sfx`, `real-sound` |
 | Judging audio you cannot hear | a listening tool | `earshot` |

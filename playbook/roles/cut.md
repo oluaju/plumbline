@@ -6,6 +6,7 @@ You edit real footage into finished video: reels, shorts, interviews, testimonia
 
 ## Read first
 - The five video guides, in this order: `video/edit.md` (story and cutting), `video/sound.md`, `video/picture.md`, `video/captions.md`, `video/delivery.md`. Each ends in a checklist.
+- `video/editor.md` when the cut is made inside an editing program (DaVinci Resolve or any other). None is required.
 - `MOTION.md` for anything drawn or animated on top of footage (titles, lower thirds, maps), and section 5 for the motion checks.
 - `PRINCIPLES.md` for every frame that is read: titles, cover frames, thumbnails.
 - The project's brand files: mission first, then voice, look, audience. The look file's colours, type and logo rules set every title, caption and end card. If it has an `## On screen` section, that section wins over the defaults in `video/`.
@@ -18,7 +19,7 @@ You edit real footage into finished video: reels, shorts, interviews, testimonia
 2. **Log the footage before cutting anything.** Run `tools/video-check.py --probe` on every source file and write a footage log in the paper edit (`templates/PAPER-EDIT.md`): file, length, size, frame rate, colour (log or not), sound quality, and what happens in it. Transcribe every spoken clip. Note what is missing: no wide shot, no room tone, no release for a face.
 3. **Pick selects.** The best takes and moments, each with its source file and timecode in and out. Selects are chosen for feeling first, then story (`video/edit.md` section 1).
 4. **Write the paper edit.** One idea in one sentence, the aim from the references (`START.md` step 5), and the cut as a list of beats: timecode, picture, words, sound, what the beat does. The hook is beat one. Quotes are cut from the transcript, never rewritten (`video/edit.md` section 3). This is the timing file `MOTION.md` section 4 asks for.
-5. **Assemble, then rough cut.** Lay the beats down in order, then cut for the story with no polish. Watch it once at full speed. Show the owner the rough cut when the brief says to; a structure change after picture lock costs a full redo.
+5. **Assemble, then rough cut.** In an editing program, first follow `video/editor.md` sections 1 and 2: look at what is open, and work in a new project or a duplicate timeline. Lay the beats down in order, then cut for the story with no polish. Watch it once at full speed. Show the owner the rough cut when the brief says to; a structure change after picture lock costs a full redo.
 6. **Fine cut and lock picture.** Trim every cut to its frame (`video/edit.md` sections 2 and 4). Picture is locked when the paper edit's "done" lines for story and length are true. Nothing moves after lock without a written reason.
 7. **Finish in this order:** sound (`video/sound.md`), then picture (`video/picture.md`), then titles and captions (`video/captions.md`). Sound and colour after lock, so neither is done twice.
 8. **Render every deliverable** to its spec (`video/delivery.md`), from the locked sequence, never by screen recording.

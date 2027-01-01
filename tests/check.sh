@@ -17,7 +17,7 @@ for f in .claude-plugin/plugin.json .claude-plugin/marketplace.json README.md CO
   agents/gate-reviewer.md agents/brand-drafter.md agents/design-critic.md agents/test-writer.md \
   agents/ECC-LICENSE.txt tools/contrast.py tools/scan.py tools/shoot.sh tools/css-audit.py tools/video-check.py tools/caption-check.py \
   playbook/design/interaction.md playbook/design/consistency.md playbook/design/app-shell.md \
-  playbook/video/edit.md playbook/video/sound.md playbook/video/picture.md playbook/video/captions.md playbook/video/delivery.md \
+  playbook/video/edit.md playbook/video/sound.md playbook/video/picture.md playbook/video/captions.md playbook/video/delivery.md playbook/video/editor.md \
   playbook/film/GUIDE.md playbook/film/craft.md playbook/film/sound.md playbook/film/critic.md \
   playbook/templates/film/TREATMENT.md playbook/templates/film/SOUND.md playbook/templates/film/CRITIQUE.md \
   tools/film/browser.mjs tools/film/capture.mjs tools/film/render.mjs tools/film/master.py tools/film/gate.py \

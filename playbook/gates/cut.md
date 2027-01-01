@@ -11,6 +11,9 @@
 - [ ] It is about one idea and asks for at most one thing. A viewer who has not seen it can say both after one watch (the cold second viewer's answer is quoted in the report).
 - [ ] No dead air: a frame-by-frame watch found no run-up, repeat or unplanned pause. Every held moment is in the paper edit. [video/edit.md 5]
 - [ ] Freezes and black: `tools/video-check.py` lists every freeze over 0.5 s and every black frame, and each one is a hold the paper edit planned. Fails on any other.
+- [ ] Editor, where one was used: the open project was inspected first and written in the paper edit; all work is in a new project or a duplicate timeline and nothing of the owner's edit changed; only one agent worked in it at a time. [video/editor.md 3]
+- [ ] Editor, where one was used: every visual change was proved with a rendered frame that was looked at, not a readback; levels the scripting could not set were mixed outside and placed as stems.
+- [ ] Every cut point in speech was checked in the sound on both sides, not taken from transcript word times alone.
 - [ ] Cuts: no flash frame (a clip shorter than 3 frames that is not planned), no jump cut that is not a stated choice, and no cut mid-word. [video/edit.md 2]
 - [ ] Sound: loudness and true peak on each final file meet `video/sound.md` section 4 (-14 LUFS integrated within 1 LU, true peak at or below -2 dBTP), or the owner's written spec named in the paper edit. Fails on a number measured before the final encode, or a sound made in code left in.
 - [ ] Sound: dialogue is clear over the music on phone speakers; every cut and edit point has no click (fades of at least 2 frames); gaps are filled with room tone. [video/sound.md checklist]
