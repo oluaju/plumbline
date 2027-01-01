@@ -10,6 +10,7 @@
 Each file names its sources at the end. Nothing below is quoted at length or reproduced.
 - `playbook/PRINCIPLES.md`: six design principles from an Instagram carousel by GG Design Hub, in our own words.
 - `playbook/MOTION.md`: motion numbers and checks from an X article by Florence (@flxrnc), in our own words.
+- `playbook/video/edit.md`, `sound.md`, `picture.md`, `captions.md` and `delivery.md`: editing, sound, colour, caption and delivery practice from Walter Murch's *In the Blink of an Eye*, the Netflix Timed Text Style Guide, W3C WCAG 2.2, EBU R 128, ITU-R BT.709, YouTube Help and other named guides, in our own words. Platform numbers are dated and are re-checked before each delivery.
 - `playbook/FRAMEWORKS.md`: eleven marketing frameworks, each credited to its original author and book, summarised from an X post by Kunal Gandhi (@kunalvg).
 
 ## Design guides

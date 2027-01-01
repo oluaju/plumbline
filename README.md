@@ -11,6 +11,7 @@ A plumb line is the weighted string a builder hangs to check that a wall is true
 | `/design` | a screen, page, site, app or brand | `brand-drafter` when the brand is missing, then `design-critic`, then `gate-reviewer` |
 | `/build` | a feature, a fix or a bug | `brand-drafter` when the brand is missing, then `test-writer`, then `gate-reviewer` and the code reviewers for what changed |
 | `/launch` | a post, carousel, ad, email, listing or product film | `brand-drafter` when the brand is missing, then `gate-reviewer` |
+| `/cut` | a reel, short, interview, testimonial, recap, tutorial or cutdown edited from real footage | `brand-drafter` when the brand is missing, then `gate-reviewer` |
 
 You talk to the command. It asks you the questions. Each agent does one job and reports back. An agent does not ask you, and it does not start another agent.
 
@@ -34,6 +35,7 @@ It works on its own. No other skills, plugins or services are needed. If you hav
 
 - **Not inventing things.** Numbers, quotes, names, prices, reviews and references are real or shown as a visible `[PROOF NEEDED: ...]`.
 - **Craft you can check.** Guides for motion and feedback, type and spacing, components and colour, and app shells, each with a yes/no checklist an agent can run, plus a CSS audit that finds stray sizes, colours and timings.
+- **Video edited like an editor would.** Guides for story and the cut, sound, colour, captions and delivery, each ending in a checklist, and two tools that measure the render: specs, freezes, black and flash frames, loudness and true peak, and caption length and reading speed.
 - **Holding to your brand.** Your colours, type, voice and mission win over any skill's taste. A change goes in a conflict table and waits for you.
 - **Remembering corrections.** When you correct it, it writes your words to a feedback log, and every later session reads it.
 - **Finishing.** Each job writes what done means before starting, checks it against a gate, and stops when it is met. No endless rebuild loops.
@@ -48,7 +50,7 @@ Open Claude Code in the project you want to work on, and run:
 /plugin install plumbline@plumbline
 ```
 
-The install command opens the plugin panel. Choose a scope. "Install for you" turns `/design`, `/build` and `/launch` on in every project on this machine. Start a new session after that, so the commands load.
+The install command opens the plugin panel. Choose a scope. "Install for you" turns `/design`, `/build`, `/launch` and `/cut` on in every project on this machine. Start a new session after that, so the commands load.
 
 From a terminal, the same two steps install it for you and skip the panel:
 
@@ -81,6 +83,7 @@ The session says what it found and stops. On your first real job in a new projec
 /build add a password reset email
 /launch a post for the new menu
 /launch film for the booking app
+/cut a 30 second reel from the interview in footage/
 ```
 
 To see it on a filled-in project first, open `examples/corner-bakery/` (a made-up bakery) and run the commands there.
@@ -108,7 +111,7 @@ studio/
   FEEDBACK.md       your corrections for this project, in your words
   mission.md        the mission, with its status (never written for you)
   brand/            voice, look, audience, positioning, references and winners
-  briefs/           one brief or story per job
+  briefs/           one brief, story or paper edit per job
   design/           mockups and screenshots
 ```
 
@@ -119,22 +122,23 @@ Corrections that hold across all your projects go to `~/.claude/studio/FEEDBACK.
 The commands are the front door. The files below are the instructions the agents follow.
 
 ```
-skills/            /design, /build, /launch
+skills/            /design, /build, /launch, /cut
 playbook/
   START.md         the nine steps every job follows
   RULES.md         rules for every session
-  roles/           how a design, build or launch job runs, and what good looks like
+  roles/           how a design, build, launch or cut job runs, and what good looks like
   gates/           the finish line for each role, one checkable line at a time
   CHECKS.md        how to run each check with only this plugin
   design/          interaction, consistency and app-shell guides, each ending in a checklist
+  video/           edit, sound, picture, captions and delivery guides, each ending in a checklist
   PRINCIPLES.md    design principles that can be checked
   film/            how a product film is made: the guide, the picture and sound bars, the critic
   MOTION.md        numbers and checks for anything that moves
   FRAMEWORKS.md    marketing frameworks and when to use each
   OPTIONAL-SKILLS.md  skills that help if installed, and the rules when they disagree
-  templates/       project, status, brief, story, report, feedback, brand files
+  templates/       project, status, brief, story, paper edit, report, feedback, brand files
 agents/            brand-drafter, design-critic, test-writer, gate-reviewer, plus seven code reviewers
-tools/             contrast.py, scan.py, css-audit.py, shoot.sh, and film/ (capture, render, master, gate)
+tools/             contrast.py, scan.py, css-audit.py, shoot.sh, video-check.py, caption-check.py, and film/ (capture, render, master, gate)
 examples/          a practice project, three bakery pieces, a practice film, and a screen, a tool and a reel
 tests/check.sh     checks the plugin's own shape
 ```
@@ -142,9 +146,9 @@ tests/check.sh     checks the plugin's own shape
 ## Requirements
 
 - Claude Code with plugin support.
-- Python 3 for `tools/contrast.py`, `tools/scan.py` and `tools/css-audit.py` (standard library only).
+- Python 3 for the tools in `tools/` (standard library only).
 - For screenshots: a browser tool in your session, or Chrome, Chromium or Edge for `tools/shoot.sh`. Without either, the screenshot lines are marked unverified and you are asked for screenshots.
-- For video checks: `ffmpeg`. Without it, those lines are marked unverified.
+- For video checks and `/cut`: `ffmpeg` and `ffprobe`. Without them, those lines are marked unverified.
 - For product films: Node 18 or later, Playwright, NumPy, `ffmpeg` and Chrome or Chromium. Tesseract is optional.
 
 ## Words it uses
@@ -155,7 +159,7 @@ tests/check.sh     checks the plugin's own shape
 
 ## Credits
 
-See `THIRD-PARTY.md`. The seven code reviewer agents are adapted from ECC (MIT). The design principles, motion numbers and marketing frameworks are summarised in our own words, with each source named in its file.
+See `THIRD-PARTY.md`. The seven code reviewer agents are adapted from ECC (MIT). The design principles, motion numbers, video guides and marketing frameworks are summarised in our own words, with each source named in its file.
 
 ## More
 

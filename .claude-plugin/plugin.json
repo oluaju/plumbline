@@ -1,7 +1,7 @@
 {
   "name": "plumbline",
-  "version": "1.0.0",
-  "description": "Check every job against a line before it counts as done. /design, /build and /launch load the project's brand and past corrections, write a brief, do the work, pass a written gate, get a fresh review, and report. Includes read-only reviewer agents.",
+  "version": "1.1.0",
+  "description": "Check every job against a line before it counts as done. /design, /build, /launch and /cut load the project's brand and past corrections, write a brief, do the work, pass a written gate, get a fresh review, and report. Includes read-only reviewer agents.",
   "license": "MIT",
   "keywords": [
     "design",
@@ -9,7 +9,9 @@
     "marketing",
     "workflow",
     "review",
-    "brand"
+    "brand",
+    "video",
+    "editing"
   ],
   "author": {
     "name": "O. Arowolaju",

@@ -1,6 +1,6 @@
 # Rules for every session
 
-These hold for `/design`, `/build` and `/launch` in every project. One page here, one guide per role in `roles/`, one finish line per role in `gates/`.
+These hold for `/design`, `/build`, `/launch` and `/cut` in every project. One page here, one guide per role in `roles/`, one finish line per role in `gates/`.
 
 ## How work moves
 1. The owner raises something. It is written down as a short brief (`templates/BRIEF.md`), or as a story with acceptance criteria for a build (`templates/STORY.md`).

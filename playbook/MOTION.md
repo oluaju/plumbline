@@ -1,6 +1,6 @@
 # Motion: numbers, timing and checks
 
-How anything that moves is directed and checked: web motion in `/design`, films, loops, reels and animated stills in `/launch`. Whatever builds the motion (CSS, an animation library, a video tool), this page gives the numbers to brief it with and the checks it must pass.
+How anything that moves is directed and checked: web motion in `/design`, films, loops, reels and animated stills in `/launch`, and titles and graphics on footage in `/cut` (whose own craft is in `video/`). Whatever builds the motion (CSS, an animation library, a video tool), this page gives the numbers to brief it with and the checks it must pass.
 
 Kept in our own words with the source. The playbook's rules still win: real or licensed sound, nothing posted, and the project's brand over any default.
 

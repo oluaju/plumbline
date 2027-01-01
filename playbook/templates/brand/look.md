@@ -14,6 +14,9 @@ The files, the clear space, and what must never be done to it.
 ## Pictures
 What kind of pictures are right, and where they come from.
 
+## On screen
+For video: the title and caption typeface, size and colour, the lower third, the end card, any logo sting, and the look of the grade. Leave it empty until there is real material or the owner's words.
+
 ## What we refuse
 The look this project must not have, and the category default it avoids.
 
