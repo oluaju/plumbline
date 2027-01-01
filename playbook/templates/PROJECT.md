@@ -1,6 +1,6 @@
 # Project: <name>
 
-The one page every `/design`, `/build` and `/launch` session reads first about this project. Fill it from real material and the owner's words. Leave a line empty before guessing.
+The one page every `/design`, `/build`, `/launch` and `/cut` session reads first about this project. Fill it from real material and the owner's words. Leave a line empty before guessing.
 
 ## What this is
 One or two sentences.
@@ -24,7 +24,7 @@ How changes land here, for example: "code on a branch and merged by pull request
 The command that proves the code is sound, for example `npm run check`. Empty if none yet.
 
 ## Team guide
-If this project has its own guide for design, build or launch work, its path. It runs the job.
+If this project has its own guide for design, build, launch or cut work, its path. It runs the job.
 
 ## Brand files
 - Mission: `mission.md` (status is on its first line)

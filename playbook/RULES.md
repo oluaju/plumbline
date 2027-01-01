@@ -1,6 +1,6 @@
 # Rules for every session
 
-These hold for `/design`, `/build` and `/launch` in every project. One page here, one guide per role in `roles/`, one finish line per role in `gates/`.
+These hold for `/design`, `/build`, `/launch` and `/cut` in every project. One page here, one guide per role in `roles/`, one finish line per role in `gates/`.
 
 ## How work moves
 1. The owner raises something. It is written down as a short brief (`templates/BRIEF.md`), or as a story with acceptance criteria for a build (`templates/STORY.md`).
@@ -26,6 +26,21 @@ These hold for `/design`, `/build` and `/launch` in every project. One page here
 - **A call made for the owner is marked** `ASSUMED <date>` and said to them in the same message. Never assume anything about money, deleting people's data, sign-in, legal claims or anything published in their name. Ask.
 - **A correction from the owner is written down at once** in the right feedback log, before carrying on (`START.md` step 6).
 - **A skill is a helper, not the boss.** Where a skill's rule fights the project's brand or this page, the brand and this page win, and the waiver is noted.
+
+## Generated pictures and words on screen
+These hold for every role. The gates check them.
+- **By default, finished work has no generated pictures.** A generated image is allowed only when the owner says yes for this job, and only for what makes no claim: a background, a texture, a prop, an abstract still. Stand-ins in directions the owner is choosing between stay allowed when labelled as stand-ins.
+- **Never generated:** people or faces, the product or its screens, real places or events, logos, or anything shown as real. No made-up person is pictured (made-up sample rows of text follow "Never invent" above).
+- **Paid generation waits for the owner's yes** to this job and the number of calls, with the cost quoted first (the exception under "The rules" above).
+- **Look at every generated image** at full size before using it. One with a fault (extra fingers, melted letters, a stray face) is thrown out, not hidden.
+- **Say so at handover.** The report lists every generated image: the tool, the file and where it is used.
+- **Every word on screen is set in type from real, licensed font files:** the project's brand fonts, or a licensed font the owner approved. Never letters drawn by an image or video model. A generated image with letters in it has them removed, or is not used.
+
+## Which command takes a video
+- **Camera footage in it** (people, places, events, or the product filmed on a camera): `/cut`. It runs by `roles/cut.md` and `gates/cut.md`.
+- **Only the product's real screens, type and drawn shapes:** `/launch film`. It runs by `film/GUIDE.md` and `gates/launch.md`.
+- If the owner typed the other command, say which one this is and run that one's guide and gate. One video, one gate.
+- Screens shown inside a cut are captured with `tools/film/capture.mjs` and placed as shots. The sound rules for both are in `video/sound.md` section 4.
 
 ## Order of authority
 1. The project's own rules (`CLAUDE.md`, `AGENTS.md`), its `studio/` brand files and `studio/FEEDBACK.md`.

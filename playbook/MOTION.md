@@ -1,6 +1,6 @@
 # Motion: numbers, timing and checks
 
-How anything that moves is directed and checked: web motion in `/design`, films, loops, reels and animated stills in `/launch`. Whatever builds the motion (CSS, an animation library, a video tool), this page gives the numbers to brief it with and the checks it must pass.
+How anything that moves is directed and checked: web motion in `/design`, films, loops, reels and animated stills in `/launch`, and titles and graphics on footage in `/cut` (whose own craft is in `video/`). Whatever builds the motion (CSS, an animation library, a video tool), this page gives the numbers to brief it with and the checks it must pass.
 
 Kept in our own words with the source. The playbook's rules still win: real or licensed sound, nothing posted, and the project's brand over any default.
 
@@ -75,7 +75,7 @@ A reviewer that only looks at stills will pass a frozen film. Stills are for fra
 4. **The seam** (loops): the last frame and frame 0 differ by no more than one normal frame step.
 5. **Seek** (code-drawn): a frame drawn cold matches the same frame drawn after the one before it.
 6. **Hero size** in pixels per shot, reported as numbers.
-7. **Sound** after the final encode: -14 LUFS integrated, true peak at or below -2 dBTP, measured on the file that will be uploaded (encoding to AAC raises the peak):
+7. **Sound** after the final encode, to the levels in `video/sound.md` section 4 (-14 LUFS integrated, true peak at or below -2 dBTP), measured on the file that will be uploaded:
    ```bash
    ffmpeg -hide_banner -nostats -i film_final.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -A20 Summary | grep -E 'I:|Peak:'
    ```

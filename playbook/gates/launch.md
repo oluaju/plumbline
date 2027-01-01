@@ -5,7 +5,9 @@
 - [ ] Every fact, number, name and quote traces to a named source. Fails on any claim with no source.
 - [ ] For client work, the client's live site was re-read today and the piece agrees with it.
 - [ ] No invented review, result, person or testimony. A real person's name, face or words has their yes.
-- [ ] No AI-generated people or scenes. Every picture is real work, a real screen, a real photo, or stock the owner has said yes to.
+- [ ] No AI-generated people or scenes. Every picture is real work, a real screen, a real photo, stock the owner has said yes to, or a generated image the next line allows.
+- [ ] Generated pictures: none, or only what `RULES.md` "Generated pictures and words on screen" allows, with the owner's yes for this job written in the brief (and for paid calls, the number and cost); each one was looked at full size and is listed in the report with its tool, file and where it is used. Fails on a generated person, face, product, product screen, logo or scene shown as real.
+- [ ] Every word on screen or on the page is set from a real, licensed font file. Fails on letters drawn by an image or video model.
 - [ ] It sounds like the project's voice file. Fails on hype words, fake urgency or an em dash.
 - [ ] A plain-language pass was run and a cold second reader read it.
 - [ ] The words passed the copy scan in `CHECKS.md` section 3 (`tools/scan.py`), and fit the platform's current limits. Fails if a flagged line is left with no written reason.
