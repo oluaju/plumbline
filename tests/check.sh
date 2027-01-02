@@ -65,7 +65,7 @@ for name in $(grep -rhoE '`(roles|gates|templates|design|film|video)/[A-Za-z/._-
 done
 
 # nothing private or machine-specific
-hits=$(grep -rnE '/Users/|/home/[a-z]|C:\\\\Users' --include='*.md' --include='*.json' --include='*.py' --include='*.sh' . | grep -v '^./tests/check.sh' | head -5)
+hits=$(grep -rnE '/Users/|/home/[a-z]|C:\\\\Users' --include='*.md' --include='*.json' --include='*.py' --include='*.sh' --exclude-dir=.git . | grep -v '^./tests/check.sh' | head -5)
 [ -z "$hits" ] || bad "machine paths: $hits"
 # optional: PRIVATE_WORDS=/path/to/list.txt (one word per line, kept outside this repo)
 if [ -n "${PRIVATE_WORDS:-}" ] && [ -f "$PRIVATE_WORDS" ]; then
@@ -76,7 +76,7 @@ if [ -n "${PRIVATE_WORDS:-}" ] && [ -f "$PRIVATE_WORDS" ]; then
   done < "$PRIVATE_WORDS"
 fi
 # em dashes in our own text (the ECC checklists in agents/ keep their author's text)
-dash=$(grep -rln --include='*.md' $'\xe2\x80\x94' . | grep -vE '^./agents/(typescript|react|swift|database|security|silent-failure|seo)' | tr '\n' ' ')
+dash=$(grep -rln --include='*.md' --exclude-dir=.git $'\xe2\x80\x94' . | grep -vE '^./agents/(typescript|react|swift|database|security|silent-failure|seo)' | tr '\n' ' ')
 [ -z "$dash" ] || bad "em dash in: $dash"
 
 # tools run
