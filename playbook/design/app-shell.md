@@ -59,7 +59,17 @@ html { scroll-padding-bottom: calc(var(--bar-h) + var(--inset-bottom) + 16px); }
 - **Too wide for the screen?** The table scrolls sideways in its own box with the first column fixed. Never drop a column without saying so.
 - **Show both directions** of a risk or a change where both matter: what a rise does as well as a fall.
 - **Charts** have axes that can be read, with units, and no blank space left unexplained. A gap in the data says it is a gap.
+- **Charts at phone width** fit the screen, or scroll sideways in their own box with a visible sign that they go on, such as a bar cut off at the edge. Nothing is cut off without that sign.
 - **Controls stay in place** when the data under them changes.
+
+**Dashboards.** A dashboard is a screen someone opens to learn where things stand and what to do next. The data screen rules above hold, and so do these:
+
+- **Open with the answer.** Above the first chart, one plain sentence says where things stand and what needs attention. When nothing does, the sentence says so.
+- **Every alert has its cause and one action** that leads to the fix, listed worst first. Good news is never listed under "needs attention".
+- **Every big number says what it is out of and its period,** and carries a comparison (a target, last period or an average) when a real one exists. Never invent a comparison to fill the space. Two measures with different bases do not share one card as if they were the same.
+- **Exceptions first, then the full list.** Show the items that need attention, then one link to the full list that shows its count. The count says what is not shown, so nothing is dropped without saying so.
+- **One source, one today.** Each number comes from one source, and every card and screen uses the same "today" and time zone. The same total, percentage or status reads the same everywhere. If two figures really count different things, their labels say so.
+- **Status colours mark status only,** never a category, and always with a word or shape as well (`consistency.md` section 4). Categories use other colours.
 
 ## 4. Flow states from the same parts
 

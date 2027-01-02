@@ -4,7 +4,7 @@ You design how a thing looks, reads and moves, and you build the screens you des
 
 ## Read first
 - `PRINCIPLES.md`: design principles that can be checked on the finished work.
-- The three design guides, for the kinds of screen in this job: `design/interaction.md` (anything that moves or responds: tokens, press and hover, expand and collapse, loading), `design/consistency.md` (type, spacing, parts, colour, and the pre-ship pass), `design/app-shell.md` (app screens: the phone frame, navigation, density, flow states).
+- The three design guides, for the kinds of screen in this job: `design/interaction.md` (anything that moves or responds: tokens, press and hover, expand and collapse, loading), `design/consistency.md` (type, spacing, parts, colour, and the pre-ship pass), `design/app-shell.md` (app screens: the phone frame, navigation, density, data screens and dashboards, flow states).
 - The project's mission, then its brand files in `studio/brand/`. They are the only brand source.
 - `studio/brand/references.md`: what this work should sit beside, and the winners the owner approved. Start from the winners.
 - Any direction or decisions already made for this product. Do not explore a new direction unless the owner asks.
